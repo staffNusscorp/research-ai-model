@@ -5,8 +5,17 @@
 ## Repositori & Infrastruktur
 - **Workspace**: `c:\Users\user\Research` (CPU i5-6300U 2-core, 7.7 GB RAM, tanpa GPU).
 - **GitHub**: `https://github.com/staffNusscorp/research-ai-model.git` (SHA-256 git object format, branch `main`).
-- **Vercel Scope**: `swandaru-6420` (project `research-ai-model`, static `public/` + Node.js Serverless Functions `api/*.js`).
-- **Google Drive Target**: `14Wp8npR4bcBuFYkpWVfNJivKg0XJa6hR` (HANYA dataset, hasil metrik, ASR/chatbot corpora, & math/econ — DILARANG upload `.py` / source code).
+- **Vercel Scope**: `swandaru-6420` (`prj_NM47BOcKvplvMOm2RGaEyvhtSrfa`, URL produksi `https://research-ai-model.vercel.app`, static `public/` + Node.js Serverless Functions `api/*.js`).
+- **Google Drive Target**: `14Wp8npR4bcBuFYkpWVfNJivKg0XJa6hR` (HANYA dataset & hasil non-kode — DILARANG upload `.py` / source code):
+  - `01_Dataset_CSV`: `1qNtBK44OaXH9pm-Ab-XHdfaj34NwpNpH`
+  - `02_Dataset_JSON`: `1a546wBuZRQpHSaLYMi2LB4mDBl4FiF7z`
+  - `03_Dataset_JSONL`: `1MKmB2vAEenLZjE05LjbHwtNka2fxlDrN`
+  - `04_Dataset_XLSX`: `1q8jcTo8k49om_H83vOmhSm6Wggw5-hxW`
+  - `05_Hasil_Pipeline_11_Tahap`: `12nK10iMPk5FXI5H2w4dsmW7XCIv3P5uX`
+  - `06_ASR_Research_Indonesia_UMKM`: `18nNMcRRQ4j91bosAfG9x99QoaK59jlqS`
+  - `07_Human_Agent_Chatbot_Sektoral`: `16S513xrRQH2J8sSOV9kuvvLwv0G-xsyS`
+  - `08_Matematika_Ekonomi_10_Lanjutan`: `1la9BfCkyjWWMDic-p9Z4YuoV4qvK9aqC`
+  - `09_Katalog_dan_Dokumentasi`: `10cmJsY4PMfHzOawvR4s2nt4Xt_cnlYdh`
 - **Keamanan**: `NVIDIA_BUILD_API_KEY` dan `NVIDIA_DECISION_API_KEY` tersimpan hanya di `.env` (gitignored & vercelignored). Hanya teks berlisensi terbuka (`CC BY-SA`) atau `SINTETIS` yang dikirim ke NVIDIA API.
 
 ## Peta File Inti
