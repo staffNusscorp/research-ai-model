@@ -1,0 +1,5 @@
+﻿scheme,bits_per_weight,test_ce_loss,test_accuracy,test_f1_macro,acc_retention_pct
+FP32_Baseline,32.0,0.571,0.907,0.8737,100.0
+Q4_K_M,5.252,0.5342,0.907,0.8737,100.0
+FP4_FP8_Mixed,6.181,0.5702,0.907,0.8737,100.0
+NVFP4,4.708,0.586,0.9302,0.9308,102.56

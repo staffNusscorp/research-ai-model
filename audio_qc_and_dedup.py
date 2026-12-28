@@ -316,6 +316,75 @@ def collect_all_candidates() -> List[Dict]:
                 "split": item["split"],
             }
         )
+    # 3. OpenSLR 41 Javanese (CC BY-SA 4.0) - NON-Atika88 human recordings
+    slr_idx_p = Path("data/asr_research/openslr41_javanese_full_index.jsonl")
+    slr_wav_dir = FINAL_WAV_DIR / "06_human_openslr41_javanese_ccbysa"
+    slr_cand_dir = CANDIDATE_DIR / "06_human_openslr41_javanese_ccbysa"
+    if slr_idx_p.exists():
+        slr_meta = {
+            json.loads(ln)["id"]: json.loads(ln)
+            for ln in slr_idx_p.read_text(encoding="utf-8").splitlines()
+            if ln.strip()
+        }
+        src_list = sorted(slr_wav_dir.glob("*.wav")) if slr_wav_dir.exists() else sorted(slr_cand_dir.glob("*.wav"))
+        for idx_s, swf in enumerate(src_list):
+            cw = slr_cand_dir / swf.name
+            cw.parent.mkdir(parents=True, exist_ok=True)
+            if swf != cw and (not cw.exists() or swf.stat().st_mtime > cw.stat().st_mtime):
+                shutil.copy2(swf, cw)
+            m = slr_meta.get(swf.stem)
+            if not m:
+                continue
+            sp = "train" if idx_s < int(len(src_list) * 0.65) else ("valid" if idx_s < int(len(src_list) * 0.82) else "test")
+            seen_text_keys.add(_norm_text_key(m["text"]))
+            candidates.append(
+                {
+                    "id": f"slr41_{swf.stem}",
+                    "text": m["text"],
+                    "language": "jv",
+                    "speaker_id": m["speaker_id"],
+                    "cand_path": cw,
+                    "sub_context": "06_human_openslr41_javanese_ccbysa",
+                    "sector": "umkm_umum",
+                    "context": f"javanese_human_{m.get('gender', 'U')}",
+                    "source": "recorded",
+                    "status_sintetis": "MANUSIA_ASLI",
+                    "dataset_origin": "OpenSLR_41_Javanese_CC_BY_SA_4.0",
+                    "split": sp,
+                }
+            )
+
+    # 4. PyTorch NeuralMelTTS + Clear Indonesian Speech (07_tts_mudah_dipahami_umkm_sintetis)
+    tts_man_p = Path("data/asr_research/tts_clear_trained_manifest.jsonl")
+    tts_cand_dir = CANDIDATE_DIR / "07_tts_mudah_dipahami_umkm_sintetis"
+    if tts_man_p.exists():
+        tts_rows = [json.loads(ln) for ln in tts_man_p.read_text(encoding="utf-8").splitlines() if ln.strip()]
+        for idx_t, r in enumerate(tts_rows):
+            swf = Path(r["audio_filepath"])
+            cw = tts_cand_dir / swf.name
+            cw.parent.mkdir(parents=True, exist_ok=True)
+            if swf.exists() and (not cw.exists() or swf.stat().st_mtime > cw.stat().st_mtime):
+                shutil.copy2(swf, cw)
+            if not cw.exists():
+                continue
+            seen_text_keys.add(_norm_text_key(r["text_ref"]))
+            candidates.append(
+                {
+                    "id": r["id"],
+                    "text": r["text_ref"],
+                    "language": "id",
+                    "speaker_id": r["speaker_id"],
+                    "cand_path": cw,
+                    "sub_context": "07_tts_mudah_dipahami_umkm_sintetis",
+                    "sector": r["sector"],
+                    "context": "tts_trained_atau_mudah_dipahami",
+                    "source": "synthetic_tts",
+                    "status_sintetis": r["jenis_tts"],
+                    "dataset_origin": "NeuralMelTTS_&_Clear_Indonesian_TTS",
+                    "split": "test" if idx_t % 4 == 3 else "train",
+                }
+            )
+
     return candidates
 
 

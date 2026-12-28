@@ -13,3 +13,5 @@
 /*.md
 /.agents/
 /public/storage/
+/internal_audio_nc/
+/hasil/checkpoints_heavy/

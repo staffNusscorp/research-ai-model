@@ -191,6 +191,23 @@ def build_all_exports() -> Dict[str, int]:
     if Path("hasil/audit_keseluruhan.json").exists():
         au = json.loads(Path("hasil/audit_keseluruhan.json").read_text(encoding="utf-8"))
         D["audit_keseluruhan_dedup"] = [{"metrik": k, "nilai": _flatten_val(v)} for k, v in au.items()]
+    if Path("data/asr_research/openslr41_javanese_full_index.jsonl").exists():
+        D["openslr41_javanese_full_index"] = _read_jsonl("data/asr_research/openslr41_javanese_full_index.jsonl")
+    if Path("data/asr_research/corpora_ekstraksi_non_atika88.jsonl").exists():
+        D["corpora_ekstraksi_non_atika88"] = _read_jsonl("data/asr_research/corpora_ekstraksi_non_atika88.jsonl")
+    if Path("hasil/whisper_finetune_eval.json").exists():
+        wf = json.loads(Path("hasil/whisper_finetune_eval.json").read_text(encoding="utf-8"))
+        D["whisper_full_finetune_eval"] = [{"metrik": k, "nilai": _flatten_val(v)} for k, v in wf.items()]
+    if Path("data/asr_research/whisper_sample_predictions.jsonl").exists():
+        D["whisper_sample_predictions"] = _read_jsonl("data/asr_research/whisper_sample_predictions.jsonl")
+    if Path("hasil/neural_tts_training_eval.json").exists():
+        nt = json.loads(Path("hasil/neural_tts_training_eval.json").read_text(encoding="utf-8"))
+        D["neural_tts_training_eval"] = [{"metrik": k, "nilai": _flatten_val(v)} for k, v in nt.items()]
+    if Path("data/asr_research/tts_clear_trained_manifest.jsonl").exists():
+        D["tts_clear_trained_manifest"] = _read_jsonl("data/asr_research/tts_clear_trained_manifest.jsonl")
+    if Path("hasil/retrain_non_atika88_eval.json").exists():
+        rn = json.loads(Path("hasil/retrain_non_atika88_eval.json").read_text(encoding="utf-8"))
+        D["retrain_non_atika88_quantized"] = rn.get("after_retraining_quantized", [])
 
     for x in ("csv", "json", "jsonl", "xlsx"):
         os.makedirs("dataset/" + x, exist_ok=True)

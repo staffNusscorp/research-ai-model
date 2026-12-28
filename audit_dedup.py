@@ -21,11 +21,20 @@ def run_dedup_audit(clean_legacy_duplicates: bool = True) -> Dict:
                 shutil.rmtree(legacy)
                 removed.append(str(legacy).replace("\\", "/"))
 
-    # 2. Audit ALL .wav files across entire repo (excluding scratch/)
+    # 2. Audit canonical public WAV files under audio_wav_qc/ and internal non-commercial WAVs separately
     wav_files = [
         p for p in Path(".").rglob("*.wav")
-        if "scratch" not in p.parts and ".git" not in p.parts and "node_modules" not in p.parts
+        if "scratch" not in p.parts
+        and ".git" not in p.parts
+        and "node_modules" not in p.parts
+        and "internal_audio_nc" not in p.parts
     ]
+    nc_wav_files = [p for p in Path("internal_audio_nc").rglob("*.wav")] if Path("internal_audio_nc").exists() else []
+    nc_sha_map: Dict[str, List[str]] = collections.defaultdict(list)
+    for wf in nc_wav_files:
+        nc_sha_map[_sha256(wf)].append(str(wf).replace("\\", "/"))
+    dup_nc_wavs = {k: v for k, v in nc_sha_map.items() if len(v) > 1}
+
     wav_sha_map: Dict[str, List[str]] = collections.defaultdict(list)
     for wf in wav_files:
         wav_sha_map[_sha256(wf)].append(str(wf).replace("\\", "/"))
@@ -50,10 +59,13 @@ def run_dedup_audit(clean_legacy_duplicates: bool = True) -> Dict:
         "unique_wav_sha256_count": len(wav_sha_map),
         "duplicate_wav_groups": len(dup_wavs),
         "duplicate_wav_details": dup_wavs,
+        "internal_nc_wav_files": len(nc_wav_files),
+        "internal_nc_unique_sha256": len(nc_sha_map),
+        "internal_nc_duplicate_groups": len(dup_nc_wavs),
         "total_dataset_files_csv_xlsx_jsonl": len(ds_files),
         "duplicate_dataset_sha256_groups": len(dup_ds),
         "duplicate_public_files_in_git": len(public_dup_files),
-        "status_audit": "PASS_ZERO_DUPLICATION" if (not dup_wavs and not dup_ds and not public_dup_files) else "WARN_DUPLICATES_FOUND",
+        "status_audit": "PASS_ZERO_DUPLICATION" if (not dup_wavs and not dup_nc_wavs and not dup_ds and not public_dup_files) else "WARN_DUPLICATES_FOUND",
     }
     Path("hasil/audit_keseluruhan.json").write_text(json.dumps(audit, ensure_ascii=False, indent=2), encoding="utf-8")
     return audit

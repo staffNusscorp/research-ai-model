@@ -1,48 +1,50 @@
 {
-  "total_candidates": 84,
-  "qc_passed_promoted": 83,
-  "qc_rejected": 1,
+  "total_candidates": 143,
+  "qc_passed_promoted": 143,
+  "qc_rejected": 0,
   "denoise_applied": false,
-  "total_audio_duration_sec": 545.49,
-  "calculated_pcm_storage_D_bytes": 17455680,
-  "calculated_pcm_storage_MB": 16.647,
+  "total_audio_duration_sec": 839.0,
+  "calculated_pcm_storage_D_bytes": 26847936,
+  "calculated_pcm_storage_MB": 25.604,
   "P_source": {
-    "recorded": 0.3976,
-    "synthetic_tts": 0.6024
+    "recorded": 0.5105,
+    "synthetic_tts": 0.4895
   },
   "P_speaker_top5": {
-    "id-ID-GadisNeural": 0.3855,
-    "F1": 0.2651,
-    "id-ID-ArdiNeural": 0.2169,
-    "fleurs_1515": 0.012,
-    "fleurs_1537": 0.012
+    "id-ID-GadisNeural": 0.2378,
+    "id-ID-ArdiNeural": 0.2098,
+    "F1": 0.1538,
+    "IndonesianMelTTS_Trained": 0.042,
+    "jvf_00264": 0.014
   },
   "counts_by_sector": {
-    "umkm_umum": 47,
-    "pertanian": 4,
-    "manufaktur": 4,
-    "konstruksi": 4,
-    "perdagangan": 3,
-    "transportasi": 3,
-    "akomodasi_mamin": 3,
-    "infokom": 3,
-    "keuangan_fintech": 2,
-    "kesehatan_farmasi": 2,
-    "pendidikan_edtech": 2,
-    "energi_tambang": 2,
+    "umkm_umum": 89,
+    "pertanian": 5,
+    "manufaktur": 5,
+    "konstruksi": 5,
+    "perdagangan": 5,
+    "transportasi": 5,
+    "akomodasi_mamin": 5,
+    "infokom": 4,
+    "keuangan_fintech": 4,
+    "kesehatan_farmasi": 4,
+    "pendidikan_edtech": 3,
+    "energi_tambang": 3,
     "properti_infrastruktur": 2,
-    "pemerintahan_spbe": 2
+    "pemerintahan_spbe": 4
   },
   "counts_by_subfolder": {
     "01_human_atika88_11class": 22,
     "02_human_fleurs_id": 11,
     "03_umkm_8sektor_sintetis": 28,
     "04_sektor_besar_human_agent_chatbot": 12,
-    "05_nusax_alignment_ekonomi": 10
+    "05_nusax_alignment_ekonomi": 10,
+    "06_human_openslr41_javanese_ccbysa": 40,
+    "07_tts_mudah_dipahami_umkm_sintetis": 20
   },
   "weighted_training_wi_by_source": {
-    "recorded": 1.2576,
-    "synthetic_tts": 0.83
+    "recorded": 0.9795,
+    "synthetic_tts": 1.0214
   },
   "nvidia_probes": {
     "cosmos3_nano_probe": {
@@ -53,7 +55,7 @@
     "nemotron_omni_audio_check": {
       "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
       "http_code": 200,
-      "content": "{\"transkrip\": \"Robert, bisa kakamu menjelaskan langkah-langkahnya dalam detail\", \"sektor\": \"Speech\"}"
+      "content": "{\"transkrip\": \"Robert, bisa kakamu menjelaskan langkah-langkah yang dengal dibuat detail?\", \"sektor\": \"Speech\"}"
     }
   }
 }

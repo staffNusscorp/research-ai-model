@@ -1,0 +1,6 @@
+﻿id,dataset_origin,whisper_lang,baseline_wer,finetuned_wer,baseline_cer,finetuned_cer,reference,baseline_pred,finetuned_pred
+slr41_jvm_01932_00066620702,OpenSLR_41_Javanese,jw,1.0,1.0,0.2069,0.1724,menawi payakumbuh kinten kinten dhateng bandhara sedinten sewengi,"Menawi Paya Kumbuh, kintan kintan datang bandara sattintan soongi.",menawi paya kumbuh kintan kintan datang bandara setin tansoongi
+slr41_jvm_01519_00065406946,OpenSLR_41_Javanese,jw,0.875,0.875,0.1463,0.1951,kula mantun kecalan yatra gangsal ewu teng_prep dalan,Kulomantun kechalan yotrogan sa lebuteng dalan,kulomantun kejalan yotrog gansolebuteng dalan
+slr41_jvm_05667_00035077242,OpenSLR_41_Javanese,jw,1.0,0.6667,0.2647,0.2059,nggih tentara ingkang ten kepulauan aru,Gehten Tara Incangten Kuppulawan Arru,diahtentara ingkang tan kupulawan aru
+slr41_jvf_02884_00005985621,OpenSLR_41_Javanese,jw,1.25,0.75,0.5217,0.2174,zentrum saiki wis nganyari,Zen drum 再 key vest nannary,jendrum saiki vesenganyari
+slr41_jvm_03727_00015075340,OpenSLR_41_Javanese,jw,1.0,0.9,0.3617,0.2766,aku ora wani yen dikongkon lunga nèng worcester dhewekan,Akurawanian Thikong Kondungo Neng Warchaster TV An,aku rawanian dikong kon lungo neng warchester tv an

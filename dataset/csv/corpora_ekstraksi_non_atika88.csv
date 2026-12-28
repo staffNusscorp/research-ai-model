@@ -1,0 +1,7 @@
+﻿sumber,status_akses,lisensi,distribusi_publik,total_indeks_transkrip,wav_ekstraksi_qc,mengandung_atika88
+OpenSLR 41 Javanese (SLR41),OPEN_HTTP_206,CC BY-SA 4.0,YA (GitHub + Vercel + Drive),5822,40,False
+INDspeech02 TELDIALOG (SVCSR),OPEN_GITHUB,CC BY-NC-SA 4.0,LOKAL_TERISOLASI_NC,100,36,False
+ASR-SIndoDuSC (MagicHub),OPEN_HTTP_206,MagicData Personal Non-Commercial (No Redistribution),LOKAL_TERISOLASI_NO_REDIST,3296,36,False
+ASR-IndoCSC (MagicHub),OPEN_HTTP_206,MagicData Personal Non-Commercial (No Redistribution),LOKAL_TERISOLASI_NO_REDIST,2947,24,False
+BabelSpeech Indonesian Colloquial,GATED_HTTP_401_HF,HF Community Gated Terms,DROP_IN_INGEST_SIAP_PAKAI,0,0,False
+Common Voice Indonesian 28.0,GATED_HTTP_401_MDC,CC0-1.0 + Mozilla Data Collective ToS (No Voice Cloning / Re-host),DROP_IN_INGEST_SIAP_PAKAI,0,0,False
