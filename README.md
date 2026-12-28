@@ -4,7 +4,7 @@ Repositori riset, korpus, pipeline 11 tahap berbasis **Looped Transformer** (PyT
 
 ## Menjalankan Secara Lokal (CPU-friendly)
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-ml.txt
 cp .env.example .env   # isi NVIDIA_BUILD_API_KEY & NVIDIA_DECISION_API_KEY secara lokal
 python math_econ_10.py
 python nvidia_pipeline.py

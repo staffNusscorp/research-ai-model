@@ -3,5 +3,16 @@
 .git
 __pycache__/
 *.pyc
+*.py
+requirements-ml.txt
 .venv/
 scratch/
+data/
+dataset/
+hasil/
+SAM_CAGR.xlsx
+*.csv
+README.md
+AGENTS.md
+SESSION_CONTEXT.md
+.agents/
