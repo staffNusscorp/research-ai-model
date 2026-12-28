@@ -1,0 +1,49 @@
+{
+  "experiment": "Experimental Comparison: Next-Token Prediction (NTP) vs Multi-Token Prediction (MTP K=4)",
+  "dataset_sizes": {
+    "domain_train": 814,
+    "domain_valid": 175,
+    "domain_test": 175,
+    "chatbot_train": 32,
+    "chatbot_test": 14
+  },
+  "ntp_baseline": {
+    "mode": "NTP_Only_Baseline",
+    "train_time_ms": 51294.5,
+    "ms_per_step": 732.78,
+    "valid_ntp_loss": 1.5303,
+    "valid_perplexity": 4.62,
+    "valid_mtp_per_horizon_losses": [
+      1.5303
+    ],
+    "umkm_8sektor_test_acc": 0.4343,
+    "umkm_8sektor_test_f1": 0.3667,
+    "chatbot_14sektor_test_acc": 0.1429,
+    "chatbot_14sektor_test_f1": 0.1071,
+    "train_final_horizon_losses": []
+  },
+  "mtp_proposed": {
+    "mode": "NTP+MTP_K4",
+    "train_time_ms": 39228.3,
+    "ms_per_step": 560.4,
+    "valid_ntp_loss": 1.4868,
+    "valid_perplexity": 4.42,
+    "valid_mtp_per_horizon_losses": [
+      1.4868,
+      2.0256,
+      2.2751,
+      2.3721
+    ],
+    "umkm_8sektor_test_acc": 0.3943,
+    "umkm_8sektor_test_f1": 0.3352,
+    "chatbot_14sektor_test_acc": 0.2143,
+    "chatbot_14sektor_test_f1": 0.1429,
+    "train_final_horizon_losses": [
+      1.675,
+      2.1844,
+      2.4255,
+      2.4731
+    ]
+  },
+  "scientific_interpretation": "NTP memfokuskan kapasitas pada prediksi token kausal langkah-tunggal untuk klasifikasi & respons human agent chatbot; MTP (K=4) melatih head bantu multi-horizon secara paralel untuk memperkaya representasi struktural 8-sektor & manifest, dengan overhead komputasi terukur per langkah dan berbeda dari speculative decoding (yang hanya mempercepat inferensi via draft-verify)."
+}

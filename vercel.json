@@ -1,11 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "",
+  "buildCommand": "node scripts/stage_vercel.mjs",
   "outputDirectory": "public",
   "functions": {
     "api/*.js": {
-      "includeFiles": "public/**"
+      "includeFiles": "{dataset,hasil}/**"
     }
   },
   "headers": [
@@ -17,7 +17,7 @@
       ]
     },
     {
-      "source": "/dataset/(.*)",
+      "source": "/storage/(.*)",
       "headers": [
         { "key": "Access-Control-Allow-Origin", "value": "*" }
       ]

@@ -12,7 +12,7 @@ export async function GET(request) {
       for (const fmt of formats) {
         catalog[fmt] = (await listPublicFiles(`dataset/${fmt}`)).map((f) => ({
           file: f,
-          url: `/dataset/${fmt}/${f}`,
+          url: `/storage/dataset/${fmt}/${f}`,
         }));
       }
       return Response.json({ formats, catalog });
@@ -25,10 +25,10 @@ export async function GET(request) {
       total_rows: Array.isArray(rows) ? rows.length : 1,
       returned_rows: Array.isArray(rows) ? rows.slice(0, limit) : rows,
       downloads: {
-        csv: `/dataset/csv/${safeName}.csv`,
-        json: `/dataset/json/${safeName}.json`,
-        jsonl: `/dataset/jsonl/${safeName}.jsonl`,
-        xlsx: `/dataset/xlsx/${safeName}.xlsx`,
+        csv: `/storage/dataset/csv/${safeName}.csv`,
+        json: `/storage/dataset/json/${safeName}.json`,
+        jsonl: `/storage/dataset/jsonl/${safeName}.jsonl`,
+        xlsx: `/storage/dataset/xlsx/${safeName}.xlsx`,
       },
     });
   } catch (error) {

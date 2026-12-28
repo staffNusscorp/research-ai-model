@@ -199,19 +199,21 @@ async function boot() {
       fetchJson('/api/datasets'),
       fetchJson('/api/math'),
       fetchJson('/api/datasets?name=asr_umkm_indonesia&limit=20'),
-      fetchJson('/api/datasets?name=audio_asr_trained_dataset&limit=50').catch(() => ({returned_rows: []})),
+      fetchJson('/api/datasets?name=audio_unified_manifest&limit=90').catch(() => ({returned_rows: []})),
       fetchJson('/api/sector-route')
     ]);
-    document.getElementById('status-badge').textContent = `ONLINE · ${health.datasets_count} Dataset · ${health.pipeline_stages} Blok Metrik`;
+    document.getElementById('status-badge').textContent = `ONLINE · ${health.datasets_count} Dataset · ${wavRes.total_rows || 83} WAV QC-Pass`;
 
     const m = metrics.pipeline_11_tahap;
     const lt = m['10_looped_transformer'] || {};
     const cb = lt.continuous_batching || {};
+    const ntpMtp = metrics.ntp_vs_mtp || {};
+    const audit = metrics.audit_dedup || {};
     const kpis = [
       ['Pre-train Valid Loss', (m['1_pretrain_loss_valid'] || []).join(' → ')],
-      ['Mid-train Domain Loss', (m['4_midtrain_loss_domain'] || []).join(' → ')],
-      ['Post-train 14-Sektor Acc', m['5_posttraining']?.looped_routing_14sektor_akurasi_test ?? '-'],
-      ['Guardrail UU PDP', m['6_guardrail_uji_lulus'] ?? '-'],
+      ['NTP vs MTP PPL', `${ntpMtp.ntp_baseline?.valid_perplexity ?? '-'} → ${ntpMtp.mtp_proposed?.valid_perplexity ?? '-'}`],
+      ['QC WAV Promoted', `${metrics.audio_qc_manifest?.qc_passed_promoted ?? '-'}/${metrics.audio_qc_manifest?.total_candidates ?? '-'}`],
+      ['Zero-Dup Audit', audit.status_audit ?? '-'],
       ['RL Q-Learning Laba/Hari', 'Rp ' + (m['9_reinforcement_learning_laba_harian']?.q_learning_rp ?? '-')],
       ['KV-Cache Decode (ms)', `${lt.cached_decode_ms ?? '-'} vs ${lt.uncached_ms ?? '-'}`],
       ['Continuous Batch Eff.', `${cb.continuous_token_efficiency_pct ?? '-'}% (hemat ${cb.static_padding_waste_pct ?? '-'}%)`],
@@ -229,18 +231,23 @@ async function boot() {
       <td>${q.valid_perplexity}</td><td>${q.sentiment_f1_test}</td>
       <td>${q.sector_routing_acc_test}</td><td>${q.sector_acc_retention_pct}%</td><td>${q.chosen_minus_rejected_logp}</td>
     </tr>`).join('');
-    document.getElementById('audio-eval-json').textContent = JSON.stringify(metrics.audio_asr_eval || {}, null, 2);
+    document.getElementById('audio-eval-json').textContent = JSON.stringify({
+      audio_asr_eval: metrics.audio_asr_eval,
+      ntp_vs_mtp: metrics.ntp_vs_mtp,
+      audio_qc_manifest: metrics.audio_qc_manifest,
+      audit_dedup: metrics.audit_dedup
+    }, null, 2);
 
     document.getElementById('audio-wav-list').innerHTML = `<table>
-      <thead><tr><th>ID & Sumber</th><th>Kelas / Sektor</th><th>Split & Status</th><th>Audio (No Denoise)</th><th>Transkrip Referensi & Whisper</th></tr></thead>
-      <tbody>${(wavRes.returned_rows || []).slice(0, 24).map(w => {
-        const pubWav = '/' + String(w.wav_path || '').replace(/^data\/asr_audio_wav\//, 'dataset/wav/');
+      <thead><tr><th>ID & Sumber</th><th>Sektor / Konteks</th><th>Split & Status</th><th>Audio QC-Pass (No Denoise)</th><th>Transkrip Referensi</th></tr></thead>
+      <tbody>${(wavRes.returned_rows || []).slice(0, 36).map(w => {
+        const pubWav = '/storage/' + String(w.audio_filepath || '');
         return `<tr>
-          <td><b>${w.id}</b><div class="muted">${w.sumber_dataset} (${w.lisensi})</div></td>
-          <td>${w.kelas_kalimat} / ${w.sektor}</td>
-          <td>${w.split} · ${w.status_sintetis}<div class="muted">${w.duration_sec}s · ${w.rms_dbfs} dBFS</div></td>
+          <td><b>${w.id}</b><div class="muted">${w.dataset_origin} (${w.speaker_id})</div></td>
+          <td>${w.sector} / ${w.context}</td>
+          <td>${w.split} · ${w.status_sintetis}<div class="muted">${w.duration}s · SHA ${String(w.sha256 || '').slice(0, 10)}</div></td>
           <td><audio controls preload="none" src="${pubWav}" style="max-width:200px"></audio></td>
-          <td>${w.transcript_ref}${w.whisper_hyp ? `<div class="muted">Whisper: "${w.whisper_hyp}" (WER ${w.whisper_wer})</div>` : ''}</td>
+          <td>${w.text}</td>
         </tr>`;
       }).join('')}</tbody>
     </table>`;
@@ -250,12 +257,12 @@ async function boot() {
       const name = item.file.replace(/\.json$/, '');
       return `<tr>
         <td><b>${name}</b></td>
-        <td class="muted">4 format tersinkron</td>
+        <td class="muted">Vercel Storage + JSON API</td>
         <td>
-          <a class="dl" href="/dataset/csv/${name}.csv" download>CSV</a>
-          <a class="dl" href="/dataset/json/${name}.json" download>JSON</a>
-          <a class="dl" href="/dataset/jsonl/${name}.jsonl" download>JSONL</a>
-          <a class="dl" href="/dataset/xlsx/${name}.xlsx" download>XLSX</a>
+          <a class="dl" href="/storage/dataset/csv/${name}.csv" download>CSV</a>
+          <a class="dl" href="/storage/dataset/json/${name}.json" download>JSON</a>
+          <a class="dl" href="/storage/dataset/jsonl/${name}.jsonl" download>JSONL</a>
+          <a class="dl" href="/storage/dataset/xlsx/${name}.xlsx" download>XLSX</a>
         </td>
         <td><button class="tab" onclick="previewDataset('${name}')">Lihat JSON</button></td>
       </tr>`;

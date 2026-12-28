@@ -8,9 +8,8 @@
 /.venv/
 /scratch/
 /data/
-/dataset/
-/hasil/
 /SAM_CAGR.xlsx
 /*.csv
 /*.md
 /.agents/
+/public/storage/
