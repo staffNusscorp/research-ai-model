@@ -1,0 +1,144 @@
+{"text": "tolong siapkan upah tukang, saya ambil sore", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan cat tembok untuk besok", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur upah tukang?", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga semen hari ini?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan cat tembok, saya ambil sore makasih", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, upah tukang yang saya terima mengecewakan", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur cat tembok? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok upah tukang saya belum beres juga, kecewa makasih", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, upah tukang yang saya terima mengecewakan", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok cat tembok saya belum beres juga, kecewa makasih", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal semen biar untung? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur upah tukang?", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur semen?", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur upah tukang?", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, upah tukang kena berapa ya? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur semen?", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur cat tembok?", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga upah tukang hari ini?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "upah tukang yang saya terima mengecewakan", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan semen untuk besok", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal semen biar untung? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "cat tembok yang saya terima mengecewakan", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan semen, saya ambil sore makasih", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, upah tukang kena berapa ya?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan upah tukang untuk besok makasih", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, semen kena berapa ya?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, semen kena berapa ya? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan semen, saya ambil sore makasih", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok cat tembok saya belum beres juga, kecewa", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok cat tembok saya belum beres juga, kecewa", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, cat tembok yang saya terima mengecewakan", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, cat tembok kena berapa ya?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur cat tembok?", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, cat tembok yang saya terima mengecewakan makasih", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan upah tukang untuk besok", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur cat tembok? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga semen hari ini?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan upah tukang, saya ambil sore", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal upah tukang biar untung?", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan cat tembok, saya ambil sore makasih", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, semen kena berapa ya?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga cat tembok hari ini? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal semen biar untung?", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal semen biar untung? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, cat tembok kena berapa ya?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "semen yang saya terima mengecewakan", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, semen kena berapa ya?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur upah tukang? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan cat tembok untuk besok", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan upah tukang, saya ambil sore makasih", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan cat tembok untuk besok", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal cat tembok biar untung?", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, cat tembok yang saya terima mengecewakan makasih", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga cat tembok hari ini?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, semen yang saya terima mengecewakan makasih", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga semen hari ini? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "cat tembok yang saya terima mengecewakan makasih", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal cat tembok biar untung?", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, upah tukang yang saya terima mengecewakan makasih", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan cat tembok, saya ambil sore makasih", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal cat tembok biar untung? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal upah tukang biar untung?", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, semen yang saya terima mengecewakan", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok semen saya belum beres juga, kecewa", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur cat tembok? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal cat tembok biar untung? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal upah tukang biar untung? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga semen hari ini? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal upah tukang biar untung? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga cat tembok hari ini? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, semen yang saya terima mengecewakan", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok cat tembok saya belum beres juga, kecewa makasih", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, upah tukang kena berapa ya?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur semen? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok semen saya belum beres juga, kecewa makasih", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, upah tukang yang saya terima mengecewakan makasih", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal semen biar untung?", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok semen saya belum beres juga, kecewa makasih", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga upah tukang hari ini? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur cat tembok?", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok upah tukang saya belum beres juga, kecewa", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga upah tukang hari ini? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur upah tukang? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal cat tembok biar untung? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur semen? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan upah tukang, saya ambil sore makasih", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "semen yang saya terima mengecewakan makasih", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok cat tembok saya belum beres juga, kecewa", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan cat tembok, saya ambil sore", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, semen kena berapa ya? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan cat tembok untuk besok makasih", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok upah tukang saya belum beres juga, kecewa makasih", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, cat tembok yang saya terima mengecewakan", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan semen, saya ambil sore", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga cat tembok hari ini?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok upah tukang saya belum beres juga, kecewa", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, semen kena berapa ya? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga semen hari ini? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, cat tembok kena berapa ya?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, cat tembok kena berapa ya? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga upah tukang hari ini?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga cat tembok hari ini? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, upah tukang kena berapa ya? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok upah tukang saya belum beres juga, kecewa", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga cat tembok hari ini?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga upah tukang hari ini?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan upah tukang, saya ambil sore makasih", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan semen untuk besok makasih", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "upah tukang yang saya terima mengecewakan makasih", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan cat tembok, saya ambil sore", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan upah tukang untuk besok", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan cat tembok untuk besok makasih", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal upah tukang biar untung?", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok semen saya belum beres juga, kecewa", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur upah tukang? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan semen, saya ambil sore", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan cat tembok, saya ambil sore", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur semen?", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga semen hari ini?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan upah tukang untuk besok", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok semen saya belum beres juga, kecewa", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga upah tukang hari ini? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan semen untuk besok", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan upah tukang untuk besok makasih", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, upah tukang kena berapa ya? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan cat tembok untuk besok makasih", "sektor": "konstruksi", "intent": "pesan", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan upah tukang untuk besok makasih", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok cat tembok saya belum beres juga, kecewa makasih", "sektor": "konstruksi", "intent": "komplain", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal semen biar untung?", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur semen? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan semen, saya ambil sore makasih", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan semen untuk besok makasih", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal cat tembok biar untung?", "sektor": "konstruksi", "intent": "minta_saran", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok upah tukang saya belum beres juga, kecewa makasih", "sektor": "konstruksi", "intent": "komplain", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, upah tukang kena berapa ya?", "sektor": "konstruksi", "intent": "tanya_harga", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan semen, saya ambil sore", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal upah tukang biar untung? makasih", "sektor": "konstruksi", "intent": "minta_saran", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, cat tembok kena berapa ya? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan upah tukang, saya ambil sore", "sektor": "konstruksi", "intent": "pesan", "item": "upah tukang", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan semen untuk besok", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok semen saya belum beres juga, kecewa makasih", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan semen untuk besok makasih", "sektor": "konstruksi", "intent": "pesan", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, cat tembok kena berapa ya? makasih", "sektor": "konstruksi", "intent": "tanya_harga", "item": "cat tembok", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, semen yang saya terima mengecewakan makasih", "sektor": "konstruksi", "intent": "komplain", "item": "semen", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}

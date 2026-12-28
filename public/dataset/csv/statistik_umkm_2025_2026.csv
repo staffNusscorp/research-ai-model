@@ -1,0 +1,6 @@
+﻿indikator,periode,nilai,satuan,sumber_url,catatan
+UMKM semua sektor (Sakernas),2025-08,56680235,unit,https://upgraded.id/jumlah-umkm-di-indonesia/,dikutip dari Kementerian UMKM
+UMKM non-pertanian (SIDT-UMKM),2025-12-31,30209069,unit,https://www.statsindo.com/data/ekonomi/umkm-indonesia/,cakupan berbeda dari Sakernas
+Tenaga kerja UMKM non-pertanian,2025-12-31,45305983,orang,https://www.statsindo.com/data/ekonomi/umkm-indonesia/,
+Merchant QRIS,2026-11,51300000,merchant,https://www.delikasia.com/headline-news/umkm-indonesia-ditopang-puluhan-juta-unit-usaha-mengapa-mayoritas-belum-naik-kelas,atribusi BI via opini; verifikasi
+UMKM memakai AI (survei),2026,36.8,persen,https://www.kompasiana.com/auliashabina/6b14e6ad34777c7e3a0a21b8/dampak-pertumbuhan-e-commerce-dan-umkm-digital-terhadap-ekonomi-indonesia,sumber lemah; metodologi tidak diketahui

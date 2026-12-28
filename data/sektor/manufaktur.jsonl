@@ -1,0 +1,144 @@
+{"text": "saya mau pesan mesin jahit untuk besok", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok kemasan produk saya belum beres juga, kecewa makasih", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal bahan baku biar untung?", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur mesin jahit? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur kemasan produk?", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal kemasan produk biar untung? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan kemasan produk, saya ambil sore makasih", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga bahan baku hari ini? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bahan baku yang saya terima mengecewakan", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal kemasan produk biar untung?", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, mesin jahit kena berapa ya?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, mesin jahit kena berapa ya? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok mesin jahit saya belum beres juga, kecewa", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur bahan baku?", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok kemasan produk saya belum beres juga, kecewa", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, kemasan produk kena berapa ya?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok kemasan produk saya belum beres juga, kecewa", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, mesin jahit yang saya terima mengecewakan makasih", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan bahan baku, saya ambil sore", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, kemasan produk kena berapa ya? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan kemasan produk untuk besok", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan bahan baku untuk besok", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur kemasan produk? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga mesin jahit hari ini?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga kemasan produk hari ini?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur bahan baku?", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan bahan baku untuk besok", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, kemasan produk kena berapa ya? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok bahan baku saya belum beres juga, kecewa makasih", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan mesin jahit, saya ambil sore makasih", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kemasan produk yang saya terima mengecewakan makasih", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan kemasan produk, saya ambil sore makasih", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan bahan baku untuk besok", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga bahan baku hari ini?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur kemasan produk?", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal bahan baku biar untung? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, kemasan produk kena berapa ya?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, mesin jahit yang saya terima mengecewakan makasih", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bahan baku yang saya terima mengecewakan makasih", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok mesin jahit saya belum beres juga, kecewa", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok bahan baku saya belum beres juga, kecewa", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga mesin jahit hari ini?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga mesin jahit hari ini? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur mesin jahit? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan kemasan produk untuk besok makasih", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga kemasan produk hari ini?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan bahan baku, saya ambil sore makasih", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bahan baku yang saya terima mengecewakan makasih", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan kemasan produk, saya ambil sore", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kemasan produk yang saya terima mengecewakan", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan kemasan produk untuk besok makasih", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal mesin jahit biar untung?", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok bahan baku saya belum beres juga, kecewa", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, mesin jahit kena berapa ya? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal bahan baku biar untung?", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan kemasan produk untuk besok", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan bahan baku untuk besok makasih", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur bahan baku? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok mesin jahit saya belum beres juga, kecewa makasih", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga kemasan produk hari ini? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga kemasan produk hari ini? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal mesin jahit biar untung? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan mesin jahit untuk besok makasih", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur mesin jahit? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, bahan baku kena berapa ya? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan bahan baku, saya ambil sore", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok kemasan produk saya belum beres juga, kecewa", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan kemasan produk, saya ambil sore makasih", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal mesin jahit biar untung?", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok mesin jahit saya belum beres juga, kecewa", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan mesin jahit, saya ambil sore", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kemasan produk yang saya terima mengecewakan makasih", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur mesin jahit?", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kemasan produk yang saya terima mengecewakan", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan mesin jahit, saya ambil sore", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bahan baku yang saya terima mengecewakan", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan bahan baku, saya ambil sore", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur bahan baku? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga kemasan produk hari ini? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur bahan baku? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan mesin jahit untuk besok makasih", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan mesin jahit, saya ambil sore makasih", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, mesin jahit kena berapa ya? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan bahan baku untuk besok makasih", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal kemasan produk biar untung? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur kemasan produk? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan kemasan produk, saya ambil sore", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan bahan baku untuk besok makasih", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok bahan baku saya belum beres juga, kecewa makasih", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, mesin jahit kena berapa ya?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal kemasan produk biar untung? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, kemasan produk kena berapa ya? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, kemasan produk kena berapa ya?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan bahan baku, saya ambil sore makasih", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga mesin jahit hari ini? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan mesin jahit, saya ambil sore makasih", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga mesin jahit hari ini? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal bahan baku biar untung?", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur mesin jahit?", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga bahan baku hari ini? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga bahan baku hari ini?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal kemasan produk biar untung?", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal bahan baku biar untung? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan mesin jahit, saya ambil sore", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal kemasan produk biar untung?", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan kemasan produk untuk besok", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "mesin jahit yang saya terima mengecewakan", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan kemasan produk, saya ambil sore", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bahan baku yang saya terima mengecewakan", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok mesin jahit saya belum beres juga, kecewa makasih", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kemasan produk yang saya terima mengecewakan", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, bahan baku kena berapa ya?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kemasan produk yang saya terima mengecewakan makasih", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok mesin jahit saya belum beres juga, kecewa makasih", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur bahan baku?", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bahan baku yang saya terima mengecewakan makasih", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, bahan baku kena berapa ya? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga bahan baku hari ini? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga mesin jahit hari ini?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur kemasan produk?", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, bahan baku kena berapa ya?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok bahan baku saya belum beres juga, kecewa", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga kemasan produk hari ini?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal mesin jahit biar untung? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok bahan baku saya belum beres juga, kecewa makasih", "sektor": "manufaktur", "intent": "komplain", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur kemasan produk? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan bahan baku, saya ambil sore makasih", "sektor": "manufaktur", "intent": "pesan", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok kemasan produk saya belum beres juga, kecewa makasih", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, bahan baku kena berapa ya?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "mesin jahit yang saya terima mengecewakan makasih", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal bahan baku biar untung? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan kemasan produk untuk besok makasih", "sektor": "manufaktur", "intent": "pesan", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur mesin jahit?", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan mesin jahit untuk besok makasih", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok kemasan produk saya belum beres juga, kecewa makasih", "sektor": "manufaktur", "intent": "komplain", "item": "kemasan produk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, mesin jahit kena berapa ya?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, bahan baku kena berapa ya? makasih", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, mesin jahit yang saya terima mengecewakan", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal mesin jahit biar untung?", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga bahan baku hari ini?", "sektor": "manufaktur", "intent": "tanya_harga", "item": "bahan baku", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal mesin jahit biar untung? makasih", "sektor": "manufaktur", "intent": "minta_saran", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan mesin jahit untuk besok", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, mesin jahit yang saya terima mengecewakan", "sektor": "manufaktur", "intent": "komplain", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan mesin jahit untuk besok", "sektor": "manufaktur", "intent": "pesan", "item": "mesin jahit", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}

@@ -1,0 +1,144 @@
+{"text": "ada saran soal jadwal kurir biar untung? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan jadwal kurir untuk besok makasih", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, jadwal kurir yang saya terima mengecewakan makasih", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur ongkos kirim?", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok ongkos kirim saya belum beres juga, kecewa makasih", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal ongkos kirim biar untung? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan ongkos kirim, saya ambil sore makasih", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok jadwal kurir saya belum beres juga, kecewa", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur ongkos kirim? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur sewa pikap?", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan sewa pikap, saya ambil sore", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal ongkos kirim biar untung?", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok sewa pikap saya belum beres juga, kecewa makasih", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal jadwal kurir biar untung?", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga ongkos kirim hari ini?", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal ongkos kirim biar untung? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, ongkos kirim kena berapa ya?", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur jadwal kurir? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, sewa pikap yang saya terima mengecewakan makasih", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga jadwal kurir hari ini? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan sewa pikap, saya ambil sore", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, sewa pikap yang saya terima mengecewakan", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok sewa pikap saya belum beres juga, kecewa", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, jadwal kurir kena berapa ya?", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "sewa pikap yang saya terima mengecewakan makasih", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan sewa pikap untuk besok", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ongkos kirim yang saya terima mengecewakan", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan ongkos kirim, saya ambil sore", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal sewa pikap biar untung?", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok sewa pikap saya belum beres juga, kecewa", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur sewa pikap? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga jadwal kurir hari ini?", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan ongkos kirim untuk besok", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan ongkos kirim untuk besok makasih", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, sewa pikap kena berapa ya? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan ongkos kirim, saya ambil sore", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan sewa pikap, saya ambil sore makasih", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, jadwal kurir kena berapa ya?", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur sewa pikap?", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan jadwal kurir, saya ambil sore makasih", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga ongkos kirim hari ini? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga sewa pikap hari ini? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur jadwal kurir? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok jadwal kurir saya belum beres juga, kecewa makasih", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ongkos kirim yang saya terima mengecewakan", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok ongkos kirim saya belum beres juga, kecewa makasih", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ongkos kirim yang saya terima mengecewakan makasih", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan jadwal kurir, saya ambil sore", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, ongkos kirim kena berapa ya? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan sewa pikap, saya ambil sore makasih", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga sewa pikap hari ini?", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal ongkos kirim biar untung? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur sewa pikap? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, jadwal kurir kena berapa ya? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga sewa pikap hari ini? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal ongkos kirim biar untung?", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan sewa pikap, saya ambil sore", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "sewa pikap yang saya terima mengecewakan", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, sewa pikap yang saya terima mengecewakan", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, jadwal kurir yang saya terima mengecewakan", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok ongkos kirim saya belum beres juga, kecewa", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok jadwal kurir saya belum beres juga, kecewa", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur sewa pikap?", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok sewa pikap saya belum beres juga, kecewa makasih", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga jadwal kurir hari ini?", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok sewa pikap saya belum beres juga, kecewa makasih", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan ongkos kirim, saya ambil sore", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok jadwal kurir saya belum beres juga, kecewa makasih", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur jadwal kurir?", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur ongkos kirim? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "jadwal kurir yang saya terima mengecewakan", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga jadwal kurir hari ini?", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan jadwal kurir untuk besok makasih", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, sewa pikap kena berapa ya?", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan ongkos kirim untuk besok makasih", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga ongkos kirim hari ini? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, jadwal kurir kena berapa ya? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, jadwal kurir yang saya terima mengecewakan makasih", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok jadwal kurir saya belum beres juga, kecewa makasih", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan jadwal kurir untuk besok makasih", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan ongkos kirim untuk besok makasih", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok ongkos kirim saya belum beres juga, kecewa", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan jadwal kurir untuk besok", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga sewa pikap hari ini? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan ongkos kirim untuk besok", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan sewa pikap untuk besok", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan jadwal kurir untuk besok", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan sewa pikap untuk besok makasih", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal jadwal kurir biar untung?", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan ongkos kirim untuk besok", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur jadwal kurir?", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal sewa pikap biar untung?", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, sewa pikap yang saya terima mengecewakan makasih", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok jadwal kurir saya belum beres juga, kecewa", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga ongkos kirim hari ini?", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, ongkos kirim kena berapa ya?", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga ongkos kirim hari ini? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan sewa pikap untuk besok", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan jadwal kurir, saya ambil sore", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan jadwal kurir, saya ambil sore makasih", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, jadwal kurir kena berapa ya? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal ongkos kirim biar untung?", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok ongkos kirim saya belum beres juga, kecewa", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga sewa pikap hari ini?", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, sewa pikap kena berapa ya? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan jadwal kurir, saya ambil sore makasih", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, jadwal kurir yang saya terima mengecewakan", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur ongkos kirim?", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ongkos kirim yang saya terima mengecewakan makasih", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga sewa pikap hari ini?", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan jadwal kurir untuk besok", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, sewa pikap kena berapa ya? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan sewa pikap, saya ambil sore makasih", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok ongkos kirim saya belum beres juga, kecewa makasih", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, ongkos kirim kena berapa ya?", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga jadwal kurir hari ini? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur ongkos kirim? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga jadwal kurir hari ini? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal sewa pikap biar untung?", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur ongkos kirim?", "sektor": "transportasi", "intent": "minta_saran", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, jadwal kurir kena berapa ya?", "sektor": "transportasi", "intent": "tanya_harga", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan sewa pikap untuk besok makasih", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, sewa pikap kena berapa ya?", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan ongkos kirim, saya ambil sore makasih", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal sewa pikap biar untung? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan jadwal kurir, saya ambil sore", "sektor": "transportasi", "intent": "pesan", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok sewa pikap saya belum beres juga, kecewa", "sektor": "transportasi", "intent": "komplain", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, ongkos kirim kena berapa ya? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal jadwal kurir biar untung? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur sewa pikap? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga ongkos kirim hari ini?", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal sewa pikap biar untung? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, ongkos kirim kena berapa ya? makasih", "sektor": "transportasi", "intent": "tanya_harga", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "jadwal kurir yang saya terima mengecewakan makasih", "sektor": "transportasi", "intent": "komplain", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan sewa pikap untuk besok makasih", "sektor": "transportasi", "intent": "pesan", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, sewa pikap kena berapa ya?", "sektor": "transportasi", "intent": "tanya_harga", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur jadwal kurir? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal jadwal kurir biar untung? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal jadwal kurir biar untung?", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ongkos kirim yang saya terima mengecewakan makasih", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur jadwal kurir?", "sektor": "transportasi", "intent": "minta_saran", "item": "jadwal kurir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ongkos kirim yang saya terima mengecewakan", "sektor": "transportasi", "intent": "komplain", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal sewa pikap biar untung? makasih", "sektor": "transportasi", "intent": "minta_saran", "item": "sewa pikap", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan ongkos kirim, saya ambil sore makasih", "sektor": "transportasi", "intent": "pesan", "item": "ongkos kirim", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}

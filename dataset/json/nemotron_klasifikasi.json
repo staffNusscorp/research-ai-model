@@ -1,0 +1,242 @@
+[
+ {
+  "id": "373",
+  "text": "Kangkungnya lumayan tapi kepiting saus padangnya mengecewakan kami dikasih kepiting yang kopong akhir kami tidak makan keptingnya dan dikembalikan.",
+  "gold_label": "negative",
+  "nemotron_label": "negative",
+  "sektor_pred": "akomodasi_mamin",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "560",
+  "text": "Ini salah satu contoh generasi yang tidak berguna. Bukan malah bermanfaat untuk bangsa tapi malah jadi sesuatu yang berbahaya bagi bangsa! Mantap jerat saja pakai uu ite",
+  "gold_label": "negative",
+  "nemotron_label": "negative",
+  "sektor_pred": "umkm_umum",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "619",
+  "text": "Memang lemah kita ini aku juga penakut sebenarnya",
+  "gold_label": "negative",
+  "nemotron_label": "negative",
+  "sektor_pred": "umkm_umum",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "254",
+  "text": "The peak berlokasi di dekat lembang, dataran tinggi di bandung yang sejuk dan lokasi yang sangat baik namun jalan untuk mencapai tempat ini sangat berkelok disertai tikungan tajam nan curam, tidak disarankan untuk berkendara saat hujan dan malam hari. Di the peak terdapat restoran dengan pemandangan kota bandung yang indah dari perbukitan, harga makanan yang sangat mahal dan sangat tidak sesuai.",
+  "gold_label": "negative",
+  "nemotron_label": "neutral",
+  "sektor_pred": "transportasi",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "618",
+  "text": "Saya kapok menggunakan jasa lion air",
+  "gold_label": "negative",
+  "nemotron_label": "negative",
+  "sektor_pred": "infokom",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "648",
+  "text": "Semakin apatis melaporkan hal-hal seperti ini. Karena sampai minggu lalu masih tetap belum dikerjakan. Hanya janji-janji terus.",
+  "gold_label": "negative",
+  "nemotron_label": "negative",
+  "sektor_pred": "umkm_umum",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "88",
+  "text": "Harga selangit porsi seiprit tidak janji lagi saya datang untuk yang kedua kali. Masakannya tidak beda jauh sama ema saya dong!",
+  "gold_label": "negative",
+  "nemotron_label": "negative",
+  "sektor_pred": "akomodasi_mamin",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "462",
+  "text": "Tidak mengerti ya kenapa resto ini menduduki peringkat 12 dari 1800an resto yang ada di jakarta. Harga mahal! Lokasi tersembunyi, dan rasa makanan biasa saja. Jangan terlalu percaya sama review yang menyesatkanlah.",
+  "gold_label": "negative",
+  "nemotron_label": "neutral",
+  "sektor_pred": "umkm_umum",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "729",
+  "text": "Iya benar, dia sedang jaga warung.",
+  "gold_label": "neutral",
+  "nemotron_label": "neutral",
+  "sektor_pred": "umkm_umum",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "177",
+  "text": "Gianyar terima bantuan sosial 2018 sebesar rp 44, 9 miliar",
+  "gold_label": "neutral",
+  "nemotron_label": "neutral",
+  "sektor_pred": "infokom",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "834",
+  "text": "Sore sahabat, saat ini sedang dilakukan pemeliharaan sehingga aplikasi tidak dapat diakses.",
+  "gold_label": "neutral",
+  "nemotron_label": "neutral",
+  "sektor_pred": "transportasi",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "464",
+  "text": "Kebun raya bogor bisa dijadikan salah satu tujuan destinasi wisata",
+  "gold_label": "neutral",
+  "nemotron_label": "neutral",
+  "sektor_pred": "umkm_umum",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "477",
+  "text": "Banyak hal yang dapat kita lakukan untuk mengisi waktu luang.",
+  "gold_label": "neutral",
+  "nemotron_label": "neutral",
+  "sektor_pred": "umkm_umum",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "87",
+  "text": "Baru dan tersedia, 5 sekat makan siang kotak kotak makan yooyee kotak bekal anti bocor 590",
+  "gold_label": "neutral",
+  "nemotron_label": "neutral",
+  "sektor_pred": "umkm_umum",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "500",
+  "text": "Ledakan dalam aksi protes di afghanistan tewaskan 68 orang",
+  "gold_label": "neutral",
+  "nemotron_label": "negative",
+  "sektor_pred": "sektor_lain",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "979",
+  "text": "Akses menuju dusun bambu bisa ditempuh kira-kira dalam waktu 1 - 2 jam menggunakan mobil pribadi. Berkunjung ke dusun bambu diusahakan saat petang hari karena kita dapat melihat jelas pemandangan yang ada dan waktu yang pas untuk makan malam.",
+  "gold_label": "neutral",
+  "nemotron_label": "neutral",
+  "sektor_pred": "transportasi",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "411",
+  "text": "Dekat dengan hotel saya menginap, hanya ditempuh jalan kaki, di sini banyak sekali pilihan makanannya, tempat yang luas, dan menyenangkan",
+  "gold_label": "positive",
+  "nemotron_label": "positive",
+  "sektor_pred": "akomodasi_mamin",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "262",
+  "text": "Bertempat di braga city walk yang satu gedung dengan aston dan fave hotel, tempat ini sangat nyaman buat kongkow-kongkow. Kopi campur teh yang baru pertama kali saya nikmati ternyata sangat enak, dipadu dengan telur setengah matang menjadi pendamping mengobrol bersama teman-teman. Area yang bebas merokok semakin mengasyikkan sambil menikmati pemandangan lalu lalang orang-orang yang keluar masuk mal ini.",
+  "gold_label": "positive",
+  "nemotron_label": "neutral",
+  "sektor_pred": "umkm_umum",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "874",
+  "text": "Terakhir ke hanamasa harganya 120 ribu / orang. Tapi puasnya lebih dari itu. Bisa ambil makanan sepuasnya, tapi rasa tidak mengecewakan, pintar-pintar kita saja meracik sendiri. Kalau penggemar daging sapi pasti suka ke sini",
+  "gold_label": "positive",
+  "nemotron_label": "mixed",
+  "sektor_pred": "akomodasi_mamin",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "336",
+  "text": "Untuk menuju ke the peak memang terasa sangat jauh dari pusat kota bandung, dan aksesnya yang agak membingungkan dan jalan kecil berkelok-kelok. Namun anda mungkin tidak akan tersesat karena hampir di tiap belokan ada signage menuju ke the peak. Tempatnya sangat bagus untuk anda yang mencari suasana malam romantis, dengan pemandangan malam kota yang menakjubkan.",
+  "gold_label": "positive",
+  "nemotron_label": "negative",
+  "sektor_pred": "transportasi",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "627",
+  "text": "Saya berkunjung ke restoran itu bersama dengan teman saya. Teman saya kebanyakan terkejut melihat pemandangannya yang sangat indah di malam hari. Saya berkesempatan mencoba steak impornya, sangat enak apalagi sausnya. Mmm yummi. Kalau ada kesempatan saya ingin berkunjung lagi ke sana.",
+  "gold_label": "positive",
+  "nemotron_label": "positive",
+  "sektor_pred": "akomodasi_mamin",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "256",
+  "text": "Restoran ini adalah sebuah destinasi kuliner yang wajib dikunjungi bila ke bandung. Selain makanan yang sangat memanjakan lidah makanan sunda, restoran ini juga dibangun dengan konsep makan santai di dalam saung yang dikelilingi alam hutan dan pegunungan yang dihias pepohonan rindang dan dihibur oleh gemericik air sungai sehingga menawarkan pengalaman kuliner yang teramat mengesankan. Harus dicoba bagi siapapun yang ke bandung.",
+  "gold_label": "positive",
+  "nemotron_label": "positive",
+  "sektor_pred": "akomodasi_mamin",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "803",
+  "text": "Rumah makan di jalan anggrek ini memiliki keistimewaan jenis seafood yang beragam dan ada yang masih hidup untuk dipilih dan dimasak saat itu juga. Berbagai jenis masakan dapat dipilih dan waktu tunggu yang singkat membuat kita tidak terlalu lama kelaparan menunggu. Menu kerapu kukusnya sangat enak dan gurih, apalagi bila dimasak dengan ikan yang masih segar. Lokasi cukup sejuk, harga murah.",
+  "gold_label": "positive",
+  "nemotron_label": "positive",
+  "sektor_pred": "akomodasi_mamin",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ },
+ {
+  "id": "548",
+  "text": "Seperti biasa kami selalu mencari kuliner yang lain daripada yang lain, dapatlah kami di tempat ini yaitu the restaurant padma hotel. Kami memesan menu yang ada. Ada dari indonesia, eropa dan chinese, ternyata semua masakannya enak semuanya.",
+  "gold_label": "positive",
+  "nemotron_label": "neutral",
+  "sektor_pred": "akomodasi_mamin",
+  "safe_to_train": true,
+  "model_klasifikasi": "nvidia/nemotron-3.5-lightning-30b-a3b (fallback untuk systemone degraded)",
+  "lisensi": "CC BY-SA"
+ }
+]

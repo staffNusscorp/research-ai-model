@@ -1,0 +1,144 @@
+{"text": "ada saran soal stok beras biar untung? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal sembako biar untung? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan stok beras untuk besok", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal stok beras biar untung?", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, sembako kena berapa ya?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga stok beras hari ini? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan sembako, saya ambil sore", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur stok beras?", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, sembako yang saya terima mengecewakan makasih", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, stok beras yang saya terima mengecewakan makasih", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok minyak goreng saya belum beres juga, kecewa", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal minyak goreng biar untung? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur minyak goreng? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok minyak goreng saya belum beres juga, kecewa makasih", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "stok beras yang saya terima mengecewakan", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga stok beras hari ini?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan minyak goreng, saya ambil sore makasih", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan sembako untuk besok makasih", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan sembako, saya ambil sore", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur stok beras?", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, stok beras kena berapa ya?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, sembako kena berapa ya?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "stok beras yang saya terima mengecewakan makasih", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, minyak goreng yang saya terima mengecewakan makasih", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur minyak goreng? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga stok beras hari ini? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur minyak goreng?", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan sembako, saya ambil sore makasih", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan minyak goreng, saya ambil sore makasih", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga minyak goreng hari ini?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur stok beras? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, stok beras yang saya terima mengecewakan", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok sembako saya belum beres juga, kecewa", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur minyak goreng? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga minyak goreng hari ini? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok sembako saya belum beres juga, kecewa", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok sembako saya belum beres juga, kecewa makasih", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan sembako, saya ambil sore makasih", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal stok beras biar untung? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, minyak goreng kena berapa ya?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal stok beras biar untung?", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok stok beras saya belum beres juga, kecewa", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok stok beras saya belum beres juga, kecewa", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan minyak goreng untuk besok", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, minyak goreng kena berapa ya?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal minyak goreng biar untung?", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur sembako?", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok minyak goreng saya belum beres juga, kecewa", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga minyak goreng hari ini?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok minyak goreng saya belum beres juga, kecewa makasih", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga minyak goreng hari ini? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan stok beras untuk besok makasih", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, minyak goreng kena berapa ya?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan sembako, saya ambil sore makasih", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga sembako hari ini? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur sembako? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan minyak goreng, saya ambil sore", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal sembako biar untung? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, stok beras kena berapa ya?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan minyak goreng untuk besok makasih", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, stok beras kena berapa ya?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga stok beras hari ini?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan stok beras, saya ambil sore makasih", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur sembako?", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur stok beras? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok minyak goreng saya belum beres juga, kecewa makasih", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga sembako hari ini? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, minyak goreng yang saya terima mengecewakan", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, minyak goreng yang saya terima mengecewakan makasih", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok sembako saya belum beres juga, kecewa makasih", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "sembako yang saya terima mengecewakan makasih", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, minyak goreng yang saya terima mengecewakan", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga minyak goreng hari ini? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok minyak goreng saya belum beres juga, kecewa", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan sembako, saya ambil sore", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan stok beras, saya ambil sore makasih", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok sembako saya belum beres juga, kecewa makasih", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok stok beras saya belum beres juga, kecewa", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan sembako untuk besok", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "minyak goreng yang saya terima mengecewakan makasih", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan stok beras, saya ambil sore makasih", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal minyak goreng biar untung?", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan minyak goreng untuk besok makasih", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, sembako yang saya terima mengecewakan", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "minyak goreng yang saya terima mengecewakan", "sektor": "perdagangan", "intent": "komplain", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, sembako kena berapa ya? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur sembako? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, sembako yang saya terima mengecewakan", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal sembako biar untung? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, stok beras kena berapa ya? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, stok beras yang saya terima mengecewakan", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok sembako saya belum beres juga, kecewa", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan sembako untuk besok", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga sembako hari ini?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan minyak goreng untuk besok", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga sembako hari ini? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur stok beras? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan minyak goreng untuk besok makasih", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, sembako kena berapa ya?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok stok beras saya belum beres juga, kecewa makasih", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, minyak goreng kena berapa ya? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur stok beras?", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur minyak goreng?", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok stok beras saya belum beres juga, kecewa makasih", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal sembako biar untung?", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal minyak goreng biar untung? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, stok beras kena berapa ya? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, stok beras yang saya terima mengecewakan makasih", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan stok beras, saya ambil sore", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, minyak goreng kena berapa ya? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan stok beras, saya ambil sore", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga stok beras hari ini?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan minyak goreng untuk besok", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal minyak goreng biar untung?", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur sembako?", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, sembako kena berapa ya? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan stok beras untuk besok makasih", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, stok beras kena berapa ya? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan sembako untuk besok makasih", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal sembako biar untung?", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga sembako hari ini?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, minyak goreng kena berapa ya? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur minyak goreng?", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan minyak goreng, saya ambil sore", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan stok beras untuk besok", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal minyak goreng biar untung? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan stok beras untuk besok", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan minyak goreng, saya ambil sore makasih", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga sembako hari ini?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal stok beras biar untung?", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan minyak goreng, saya ambil sore", "sektor": "perdagangan", "intent": "pesan", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan sembako untuk besok", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan stok beras untuk besok makasih", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal stok beras biar untung? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga stok beras hari ini? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, sembako yang saya terima mengecewakan makasih", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan stok beras, saya ambil sore", "sektor": "perdagangan", "intent": "pesan", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "sembako yang saya terima mengecewakan", "sektor": "perdagangan", "intent": "komplain", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur sembako? makasih", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok stok beras saya belum beres juga, kecewa makasih", "sektor": "perdagangan", "intent": "komplain", "item": "stok beras", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, sembako kena berapa ya? makasih", "sektor": "perdagangan", "intent": "tanya_harga", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga minyak goreng hari ini?", "sektor": "perdagangan", "intent": "tanya_harga", "item": "minyak goreng", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan sembako untuk besok makasih", "sektor": "perdagangan", "intent": "pesan", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal sembako biar untung?", "sektor": "perdagangan", "intent": "minta_saran", "item": "sembako", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}

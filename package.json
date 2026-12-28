@@ -1,0 +1,7 @@
+{
+  "name": "research-ai-model-nusscorp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NussCorp UMKM & Multi-Sector AI Research Dataset Store, 11-Stage Looped Transformer Pipeline, ASR & Chatbot Routing Portal"
+}

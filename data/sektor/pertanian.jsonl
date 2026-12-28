@@ -1,0 +1,144 @@
+{"text": "halo, ada saran soal bibit padi biar untung? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal pupuk biar untung?", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur bibit padi? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan pupuk, saya ambil sore makasih", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur pakan ikan?", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok pupuk saya belum beres juga, kecewa makasih", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga pupuk hari ini?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur pupuk?", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, pakan ikan kena berapa ya? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan bibit padi untuk besok", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, pupuk yang saya terima mengecewakan makasih", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan bibit padi, saya ambil sore makasih", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bibit padi yang saya terima mengecewakan", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga pupuk hari ini?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan pupuk untuk besok", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok bibit padi saya belum beres juga, kecewa", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga pakan ikan hari ini? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal bibit padi biar untung?", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga bibit padi hari ini? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur pupuk? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal pakan ikan biar untung?", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok bibit padi saya belum beres juga, kecewa", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, bibit padi kena berapa ya? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal bibit padi biar untung? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok bibit padi saya belum beres juga, kecewa", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, bibit padi kena berapa ya?", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan pakan ikan, saya ambil sore makasih", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur pakan ikan?", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, bibit padi kena berapa ya? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, bibit padi kena berapa ya? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur pakan ikan? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, pakan ikan kena berapa ya? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal bibit padi biar untung?", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, pupuk yang saya terima mengecewakan makasih", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "pupuk yang saya terima mengecewakan makasih", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan pakan ikan, saya ambil sore", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, pupuk kena berapa ya?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan pupuk, saya ambil sore", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan pakan ikan untuk besok makasih", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "pakan ikan yang saya terima mengecewakan", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal pupuk biar untung? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga pupuk hari ini? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan pupuk untuk besok makasih", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok pupuk saya belum beres juga, kecewa", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok pakan ikan saya belum beres juga, kecewa makasih", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan pakan ikan untuk besok", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, pakan ikan kena berapa ya?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan pupuk, saya ambil sore makasih", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal bibit padi biar untung?", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, pupuk kena berapa ya? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal pupuk biar untung? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal bibit padi biar untung? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur pupuk? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, pakan ikan kena berapa ya? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan bibit padi, saya ambil sore", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, pupuk yang saya terima mengecewakan", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan pakan ikan untuk besok makasih", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, pakan ikan kena berapa ya?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal pakan ikan biar untung?", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan pakan ikan, saya ambil sore", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur pakan ikan? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal pakan ikan biar untung? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, pakan ikan yang saya terima mengecewakan makasih", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, pupuk kena berapa ya?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga bibit padi hari ini?", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan pupuk untuk besok makasih", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur pupuk? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok bibit padi saya belum beres juga, kecewa makasih", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur bibit padi? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan bibit padi, saya ambil sore", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok pupuk saya belum beres juga, kecewa", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga pakan ikan hari ini? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan bibit padi, saya ambil sore", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bibit padi yang saya terima mengecewakan", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan bibit padi untuk besok", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, pakan ikan kena berapa ya?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "pakan ikan yang saya terima mengecewakan makasih", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan pakan ikan untuk besok", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok pupuk saya belum beres juga, kecewa makasih", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga bibit padi hari ini? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur bibit padi?", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur bibit padi? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur bibit padi?", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga pakan ikan hari ini?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur pupuk?", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, pupuk kena berapa ya? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal pakan ikan biar untung? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga pupuk hari ini?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal pupuk biar untung?", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal pupuk biar untung?", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, pupuk yang saya terima mengecewakan", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan bibit padi untuk besok makasih", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga pakan ikan hari ini?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, pupuk kena berapa ya?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan pupuk, saya ambil sore", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, bibit padi kena berapa ya?", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga bibit padi hari ini?", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, bibit padi kena berapa ya?", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga bibit padi hari ini? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok pakan ikan saya belum beres juga, kecewa", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bibit padi yang saya terima mengecewakan makasih", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan bibit padi, saya ambil sore makasih", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga pakan ikan hari ini? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok pakan ikan saya belum beres juga, kecewa makasih", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan pakan ikan untuk besok makasih", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok pakan ikan saya belum beres juga, kecewa", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan pakan ikan untuk besok", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan pakan ikan, saya ambil sore makasih", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok pakan ikan saya belum beres juga, kecewa", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, pakan ikan yang saya terima mengecewakan makasih", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok bibit padi saya belum beres juga, kecewa makasih", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan pupuk, saya ambil sore", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga bibit padi hari ini?", "sektor": "pertanian", "intent": "tanya_harga", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok pupuk saya belum beres juga, kecewa", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, pakan ikan yang saya terima mengecewakan", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bibit padi yang saya terima mengecewakan makasih", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bibit padi yang saya terima mengecewakan makasih", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan bibit padi, saya ambil sore makasih", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal pupuk biar untung? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, pakan ikan yang saya terima mengecewakan", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga pakan ikan hari ini?", "sektor": "pertanian", "intent": "tanya_harga", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal pakan ikan biar untung? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan pupuk untuk besok", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur pupuk?", "sektor": "pertanian", "intent": "minta_saran", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bibit padi yang saya terima mengecewakan", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan bibit padi untuk besok makasih", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan pakan ikan, saya ambil sore", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok pakan ikan saya belum beres juga, kecewa makasih", "sektor": "pertanian", "intent": "komplain", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan pupuk untuk besok makasih", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga pupuk hari ini? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "pupuk yang saya terima mengecewakan", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan pakan ikan, saya ambil sore makasih", "sektor": "pertanian", "intent": "pesan", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan bibit padi untuk besok", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal pakan ikan biar untung?", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga pupuk hari ini? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur bibit padi?", "sektor": "pertanian", "intent": "minta_saran", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur pakan ikan? makasih", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur pakan ikan?", "sektor": "pertanian", "intent": "minta_saran", "item": "pakan ikan", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan bibit padi untuk besok makasih", "sektor": "pertanian", "intent": "pesan", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, pupuk kena berapa ya? makasih", "sektor": "pertanian", "intent": "tanya_harga", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan pupuk untuk besok", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan pupuk, saya ambil sore makasih", "sektor": "pertanian", "intent": "pesan", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok bibit padi saya belum beres juga, kecewa makasih", "sektor": "pertanian", "intent": "komplain", "item": "bibit padi", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok pupuk saya belum beres juga, kecewa makasih", "sektor": "pertanian", "intent": "komplain", "item": "pupuk", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}

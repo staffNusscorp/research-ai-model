@@ -1,0 +1,144 @@
+{"text": "ada saran soal kamar homestay biar untung?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal kamar homestay biar untung? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, menu katering yang saya terima mengecewakan", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, nasi kotak kena berapa ya?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur nasi kotak?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan nasi kotak, saya ambil sore", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan menu katering untuk besok", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal menu katering biar untung? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "menu katering yang saya terima mengecewakan makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, kamar homestay kena berapa ya? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan nasi kotak untuk besok", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur menu katering? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur menu katering? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan kamar homestay untuk besok makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur kamar homestay? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal kamar homestay biar untung? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan menu katering untuk besok", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga kamar homestay hari ini?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok menu katering saya belum beres juga, kecewa", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur nasi kotak? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal nasi kotak biar untung? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kamar homestay yang saya terima mengecewakan makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, nasi kotak kena berapa ya?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal menu katering biar untung?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan nasi kotak untuk besok", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok menu katering saya belum beres juga, kecewa makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal nasi kotak biar untung? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur menu katering?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, nasi kotak kena berapa ya? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal menu katering biar untung?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga kamar homestay hari ini?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, nasi kotak yang saya terima mengecewakan makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur nasi kotak? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal kamar homestay biar untung?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, menu katering yang saya terima mengecewakan makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok menu katering saya belum beres juga, kecewa", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga nasi kotak hari ini? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan menu katering, saya ambil sore", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, kamar homestay kena berapa ya?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga nasi kotak hari ini? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan kamar homestay untuk besok", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal menu katering biar untung?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan kamar homestay untuk besok makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur kamar homestay?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, menu katering kena berapa ya?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga menu katering hari ini? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan nasi kotak untuk besok makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, nasi kotak kena berapa ya?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga menu katering hari ini? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, nasi kotak yang saya terima mengecewakan", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kamar homestay yang saya terima mengecewakan makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal nasi kotak biar untung? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur nasi kotak? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, nasi kotak yang saya terima mengecewakan", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal menu katering biar untung? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok nasi kotak saya belum beres juga, kecewa makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur nasi kotak?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kamar homestay yang saya terima mengecewakan", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, kamar homestay kena berapa ya?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan kamar homestay, saya ambil sore makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan nasi kotak untuk besok makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal menu katering biar untung? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, menu katering kena berapa ya? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan menu katering, saya ambil sore makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok nasi kotak saya belum beres juga, kecewa", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga menu katering hari ini?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga menu katering hari ini?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok menu katering saya belum beres juga, kecewa makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok kamar homestay saya belum beres juga, kecewa makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, menu katering kena berapa ya?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok nasi kotak saya belum beres juga, kecewa makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan nasi kotak untuk besok", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok kamar homestay saya belum beres juga, kecewa makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "nasi kotak yang saya terima mengecewakan", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, kamar homestay kena berapa ya? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok kamar homestay saya belum beres juga, kecewa", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok nasi kotak saya belum beres juga, kecewa makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur kamar homestay? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan menu katering, saya ambil sore", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga kamar homestay hari ini?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan nasi kotak, saya ambil sore", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, menu katering yang saya terima mengecewakan", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur kamar homestay? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "menu katering yang saya terima mengecewakan", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, nasi kotak kena berapa ya? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, kamar homestay kena berapa ya?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga menu katering hari ini? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal nasi kotak biar untung?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok menu katering saya belum beres juga, kecewa", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan nasi kotak, saya ambil sore makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal kamar homestay biar untung?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan menu katering untuk besok", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga kamar homestay hari ini? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga nasi kotak hari ini?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur menu katering? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, nasi kotak yang saya terima mengecewakan makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan kamar homestay, saya ambil sore", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok nasi kotak saya belum beres juga, kecewa", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan nasi kotak, saya ambil sore", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga nasi kotak hari ini?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal kamar homestay biar untung? makasih", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga nasi kotak hari ini?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan nasi kotak untuk besok makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan nasi kotak, saya ambil sore makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan nasi kotak, saya ambil sore makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kamar homestay yang saya terima mengecewakan", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur kamar homestay?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan menu katering untuk besok makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, menu katering kena berapa ya? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, menu katering kena berapa ya?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga kamar homestay hari ini? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, kamar homestay kena berapa ya? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal nasi kotak biar untung?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal nasi kotak biar untung?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok kamar homestay saya belum beres juga, kecewa makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kamar homestay yang saya terima mengecewakan", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan menu katering, saya ambil sore makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan kamar homestay, saya ambil sore", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur menu katering?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga menu katering hari ini?", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan kamar homestay untuk besok", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "nasi kotak yang saya terima mengecewakan makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, menu katering kena berapa ya? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan kamar homestay, saya ambil sore makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga kamar homestay hari ini? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur nasi kotak?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan kamar homestay untuk besok makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan menu katering, saya ambil sore makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok kamar homestay saya belum beres juga, kecewa", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan menu katering untuk besok makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur kamar homestay?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok kamar homestay saya belum beres juga, kecewa", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok menu katering saya belum beres juga, kecewa makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga nasi kotak hari ini? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan menu katering untuk besok makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan menu katering, saya ambil sore", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok nasi kotak saya belum beres juga, kecewa", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan kamar homestay, saya ambil sore makasih", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kamar homestay yang saya terima mengecewakan makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur menu katering?", "sektor": "akomodasi_mamin", "intent": "minta_saran", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, menu katering yang saya terima mengecewakan makasih", "sektor": "akomodasi_mamin", "intent": "komplain", "item": "menu katering", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan kamar homestay untuk besok", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, nasi kotak kena berapa ya? makasih", "sektor": "akomodasi_mamin", "intent": "tanya_harga", "item": "nasi kotak", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan kamar homestay, saya ambil sore", "sektor": "akomodasi_mamin", "intent": "pesan", "item": "kamar homestay", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}

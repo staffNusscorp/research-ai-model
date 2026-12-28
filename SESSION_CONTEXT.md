@@ -1,0 +1,21 @@
+# SESSION_CONTEXT.md — Indeks Cepat Proyek Research AI Model
+
+> Baca file ini + `hasil/metrik.json` di awal setiap sesi baru untuk menghemat token dan menjaga kualitas reasoning (5h limit). JANGAN baca seluruh file dataset mentah ke konteks.
+
+## Repositori & Infrastruktur
+- **Workspace**: `c:\Users\user\Research` (CPU i5-6300U 2-core, 7.7 GB RAM, tanpa GPU).
+- **GitHub**: `https://github.com/staffNusscorp/research-ai-model.git` (SHA-256 git object format, branch `main`).
+- **Vercel Scope**: `swandaru-6420` (project `research-ai-model`, static `public/` + Node.js Serverless Functions `api/*.js`).
+- **Google Drive Target**: `14Wp8npR4bcBuFYkpWVfNJivKg0XJa6hR` (HANYA dataset, hasil metrik, ASR/chatbot corpora, & math/econ — DILARANG upload `.py` / source code).
+- **Keamanan**: `NVIDIA_BUILD_API_KEY` dan `NVIDIA_DECISION_API_KEY` tersimpan hanya di `.env` (gitignored & vercelignored). Hanya teks berlisensi terbuka (`CC BY-SA`) atau `SINTETIS` yang dikirim ke NVIDIA API.
+
+## Peta File Inti
+- `looped_transformer.py`: PyTorch Looped Transformer (`K=3`, `d=64`, `4` heads, RoPE, Sparse MoE 4 experts top-2, per-loop KV caching, Continuous Batching scheduler, JEPA EMA, REPA).
+- `nvidia_pipeline.py`: Probe `nvidia/nemotron-3.5-decision-8b` (`/v1/systemone`) + pengayaan `nvidia/nemotron-3.5-lightning-30b-a3b` (klasifikasi 24 sampel & 8 sektor ASR UMKM).
+- `math_econ_10.py`: 10 perhitungan lanjutan (Gaussian-Cosine, ODE Orde 2 Homogen, Eigenvalues, CRT, CAGR & SAM, Momen Kedua Eksponensial, Leontief I-O, Black-Scholes, Kalman Filter, Cobb-Douglas & Gini).
+- `pipeline.py`: Eksekutor 11 tahap ML (pre-train → labelling 3 split/3 metode/fitting → validation → mid-training+replay → post-training → safety/world model → synthetics → DPO alignment → RL Q-learning → Looped Transformer → RLHF KL).
+- `ekspor.py`: Sinkronisasi 15 dataset ke `dataset/{csv,json,jsonl,xlsx}/` dan `public/{dataset,hasil}/`.
+- `api/{health,datasets,metrics,math,sector-route}.js` + `public/index.html` + `vercel.json`: Portal data store & simulator routing sektoral Vercel.
+
+## Dataset (15 Tabel di `dataset/` & `public/dataset/`)
+`pdb_sektor_2025_2026`, `statistik_umkm_2025_2026`, `katalog_dataset`, `nusax_sentimen`, `sintetis_8sektor`, `preferensi_dpo_sintetis`, `spesifikasi_alignment`, `sam_cagr`, `asr_umkm_indonesia`, `asr_lexicon_normalisasi`, `sektor_routing_context`, `chatbot_dialog_sektoral`, `nemotron_klasifikasi`, `math_econ_10_ringkasan`, `pipeline_11_tahap_metrik`.

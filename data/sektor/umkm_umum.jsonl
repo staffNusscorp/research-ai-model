@@ -1,0 +1,144 @@
+{"text": "halo, kak, pembukuan warung kena berapa ya? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, izin NIB yang saya terima mengecewakan", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok izin NIB saya belum beres juga, kecewa makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan pembukuan warung, saya ambil sore", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan pembukuan warung, saya ambil sore", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan pembukuan warung untuk besok makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, pembukuan warung kena berapa ya? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, modal usaha yang saya terima mengecewakan", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan modal usaha, saya ambil sore makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan modal usaha untuk besok makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur pembukuan warung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan izin NIB untuk besok makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga izin NIB hari ini?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok pembukuan warung saya belum beres juga, kecewa", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok modal usaha saya belum beres juga, kecewa", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok modal usaha saya belum beres juga, kecewa", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, izin NIB yang saya terima mengecewakan", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan izin NIB untuk besok makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan izin NIB, saya ambil sore", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur modal usaha?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga modal usaha hari ini? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur izin NIB? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal modal usaha biar untung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, izin NIB kena berapa ya?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok pembukuan warung saya belum beres juga, kecewa", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal izin NIB biar untung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur pembukuan warung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga modal usaha hari ini?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur modal usaha?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok modal usaha saya belum beres juga, kecewa makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, izin NIB kena berapa ya? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok modal usaha saya belum beres juga, kecewa", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok izin NIB saya belum beres juga, kecewa", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal modal usaha biar untung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, modal usaha kena berapa ya? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga modal usaha hari ini? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal pembukuan warung biar untung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, izin NIB kena berapa ya?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur pembukuan warung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal modal usaha biar untung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan izin NIB untuk besok", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, pembukuan warung kena berapa ya? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok izin NIB saya belum beres juga, kecewa", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan modal usaha, saya ambil sore", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, izin NIB yang saya terima mengecewakan makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur modal usaha? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan pembukuan warung untuk besok", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, modal usaha yang saya terima mengecewakan makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, modal usaha kena berapa ya?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan pembukuan warung, saya ambil sore makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, izin NIB kena berapa ya? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "izin NIB yang saya terima mengecewakan makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga modal usaha hari ini?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan pembukuan warung untuk besok", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga modal usaha hari ini?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur modal usaha? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok pembukuan warung saya belum beres juga, kecewa", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan pembukuan warung, saya ambil sore", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, modal usaha kena berapa ya? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan izin NIB untuk besok", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok pembukuan warung saya belum beres juga, kecewa makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "izin NIB yang saya terima mengecewakan", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, izin NIB kena berapa ya?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok izin NIB saya belum beres juga, kecewa", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur pembukuan warung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan modal usaha untuk besok", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan modal usaha, saya ambil sore makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan pembukuan warung untuk besok makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, pembukuan warung yang saya terima mengecewakan makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan izin NIB, saya ambil sore makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, modal usaha yang saya terima mengecewakan makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga pembukuan warung hari ini?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "pembukuan warung yang saya terima mengecewakan", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok pembukuan warung saya belum beres juga, kecewa makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, izin NIB kena berapa ya? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur izin NIB?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan pembukuan warung untuk besok", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan modal usaha, saya ambil sore", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok modal usaha saya belum beres juga, kecewa makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan modal usaha, saya ambil sore makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan modal usaha untuk besok", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal izin NIB biar untung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan izin NIB, saya ambil sore", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan pembukuan warung, saya ambil sore makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, pembukuan warung kena berapa ya?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "pembukuan warung yang saya terima mengecewakan makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal pembukuan warung biar untung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal izin NIB biar untung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga pembukuan warung hari ini?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal izin NIB biar untung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur izin NIB?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan pembukuan warung untuk besok makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur izin NIB?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, pembukuan warung yang saya terima mengecewakan makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur izin NIB? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal modal usaha biar untung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga izin NIB hari ini? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, modal usaha kena berapa ya? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, izin NIB yang saya terima mengecewakan makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal modal usaha biar untung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan modal usaha untuk besok makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal pembukuan warung biar untung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal izin NIB biar untung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan izin NIB, saya ambil sore makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur izin NIB? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan izin NIB untuk besok makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan modal usaha untuk besok makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur modal usaha?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan izin NIB, saya ambil sore makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga modal usaha hari ini? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal pembukuan warung biar untung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga pembukuan warung hari ini?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan izin NIB untuk besok", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal pembukuan warung biar untung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "modal usaha yang saya terima mengecewakan makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal izin NIB biar untung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, modal usaha yang saya terima mengecewakan", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal pembukuan warung biar untung?", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, pembukuan warung yang saya terima mengecewakan", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, pembukuan warung kena berapa ya?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga izin NIB hari ini? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "modal usaha yang saya terima mengecewakan", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok izin NIB saya belum beres juga, kecewa makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga pembukuan warung hari ini? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur pembukuan warung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan izin NIB, saya ambil sore", "sektor": "umkm_umum", "intent": "pesan", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga pembukuan warung hari ini? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan pembukuan warung, saya ambil sore makasih", "sektor": "umkm_umum", "intent": "pesan", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga izin NIB hari ini? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok izin NIB saya belum beres juga, kecewa makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal modal usaha biar untung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, modal usaha kena berapa ya?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga pembukuan warung hari ini? makasih", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan modal usaha, saya ambil sore", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur modal usaha? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga izin NIB hari ini?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok modal usaha saya belum beres juga, kecewa makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, pembukuan warung kena berapa ya?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur pembukuan warung? makasih", "sektor": "umkm_umum", "intent": "minta_saran", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, modal usaha kena berapa ya?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga izin NIB hari ini?", "sektor": "umkm_umum", "intent": "tanya_harga", "item": "izin NIB", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok pembukuan warung saya belum beres juga, kecewa makasih", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan modal usaha untuk besok", "sektor": "umkm_umum", "intent": "pesan", "item": "modal usaha", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, pembukuan warung yang saya terima mengecewakan", "sektor": "umkm_umum", "intent": "komplain", "item": "pembukuan warung", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}

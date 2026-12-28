@@ -1,0 +1,146 @@
+[
+ {
+  "sektor": "Pertanian",
+  "periode": "2025",
+  "pertumbuhan_persen": 5.33,
+  "basis": "tahunan (c-to-c)",
+  "sumber_url": "https://studiekonomi.com/ekonomi-indonesia/pertumbuhan-pdb-indonesia-2025-ekonomi-tumbuh-511-persen/",
+  "catatan": "angka BPS dikutip via media"
+ },
+ {
+  "sektor": "Pertanian",
+  "periode": "2026-Q3",
+  "pertumbuhan_persen": 0.46,
+  "basis": "y-on-y",
+  "sumber_url": "https://www.statsindo.com/data/ekonomi/pertumbuhan-ekonomi-lapangan-usaha/",
+  "catatan": "angka BPS dikutip via agregator"
+ },
+ {
+  "sektor": "Industri pengolahan",
+  "periode": "2025",
+  "pertumbuhan_persen": 5.3,
+  "basis": "tahunan (c-to-c)",
+  "sumber_url": "https://studiekonomi.com/ekonomi-indonesia/pertumbuhan-pdb-indonesia-2025-ekonomi-tumbuh-511-persen/",
+  "catatan": "angka BPS dikutip via media"
+ },
+ {
+  "sektor": "Industri pengolahan",
+  "periode": "2026-Q3",
+  "pertumbuhan_persen": 5.87,
+  "basis": "y-on-y",
+  "sumber_url": "https://www.statsindo.com/data/ekonomi/pertumbuhan-ekonomi-lapangan-usaha/",
+  "catatan": "angka BPS dikutip via agregator"
+ },
+ {
+  "sektor": "Konstruksi",
+  "periode": "2025",
+  "pertumbuhan_persen": 3.81,
+  "basis": "tahunan (c-to-c)",
+  "sumber_url": "https://studiekonomi.com/ekonomi-indonesia/pertumbuhan-pdb-indonesia-2025-ekonomi-tumbuh-511-persen/",
+  "catatan": "angka BPS dikutip via media"
+ },
+ {
+  "sektor": "Konstruksi",
+  "periode": "2026-Q3",
+  "pertumbuhan_persen": 6.42,
+  "basis": "y-on-y",
+  "sumber_url": "https://www.statsindo.com/data/ekonomi/pertumbuhan-ekonomi-lapangan-usaha/",
+  "catatan": "angka BPS dikutip via agregator"
+ },
+ {
+  "sektor": "Perdagangan",
+  "periode": "2025",
+  "pertumbuhan_persen": 5.49,
+  "basis": "tahunan (c-to-c)",
+  "sumber_url": "https://studiekonomi.com/ekonomi-indonesia/pertumbuhan-pdb-indonesia-2025-ekonomi-tumbuh-511-persen/",
+  "catatan": "angka BPS dikutip via media"
+ },
+ {
+  "sektor": "Perdagangan",
+  "periode": "2026-Q3",
+  "pertumbuhan_persen": 7.14,
+  "basis": "y-on-y",
+  "sumber_url": "https://www.statsindo.com/data/ekonomi/pertumbuhan-ekonomi-lapangan-usaha/",
+  "catatan": "angka BPS dikutip via agregator"
+ },
+ {
+  "sektor": "Transportasi & pergudangan",
+  "periode": "2025",
+  "pertumbuhan_persen": 8.78,
+  "basis": "tahunan (c-to-c)",
+  "sumber_url": "https://news.ddtc.co.id/berita/nasional/1817130/bps-umumkan-ekonomi-indonesia-pada-2025-tumbuh-511",
+  "catatan": "angka BPS dikutip via media"
+ },
+ {
+  "sektor": "Transportasi & pergudangan",
+  "periode": "2026-Q3",
+  "pertumbuhan_persen": 8.03,
+  "basis": "y-on-y",
+  "sumber_url": "https://www.statsindo.com/data/ekonomi/pertumbuhan-ekonomi-lapangan-usaha/",
+  "catatan": "angka BPS dikutip via agregator"
+ },
+ {
+  "sektor": "Akomodasi & makan minum",
+  "periode": "2025",
+  "pertumbuhan_persen": 7.41,
+  "basis": "tahunan (c-to-c)",
+  "sumber_url": "https://studiekonomi.com/ekonomi-indonesia/pertumbuhan-pdb-indonesia-2025-ekonomi-tumbuh-511-persen/",
+  "catatan": "angka BPS dikutip via media"
+ },
+ {
+  "sektor": "Akomodasi & makan minum",
+  "periode": "2026-Q3",
+  "pertumbuhan_persen": 11.22,
+  "basis": "y-on-y",
+  "sumber_url": "https://www.statsindo.com/data/ekonomi/pertumbuhan-ekonomi-lapangan-usaha/",
+  "catatan": "angka BPS dikutip via agregator"
+ },
+ {
+  "sektor": "Informasi & komunikasi",
+  "periode": "2025",
+  "pertumbuhan_persen": 8.35,
+  "basis": "tahunan (c-to-c)",
+  "sumber_url": "https://www.ntvnews.id/ekonomi/0187456/bps-ekonomi-indonesia-triwulan-iv-2025-tumbuh-539-persen",
+  "catatan": "angka BPS dikutip via media"
+ },
+ {
+  "sektor": "Informasi & komunikasi",
+  "periode": "2026-Q3",
+  "pertumbuhan_persen": 7.13,
+  "basis": "y-on-y",
+  "sumber_url": "https://www.statsindo.com/data/ekonomi/pertumbuhan-ekonomi-lapangan-usaha/",
+  "catatan": "angka BPS dikutip via agregator"
+ },
+ {
+  "sektor": "PDB total",
+  "periode": "2025",
+  "pertumbuhan_persen": 5.11,
+  "basis": "tahunan (c-to-c)",
+  "sumber_url": "https://www.bps.go.id/id/pressrelease/2026/02/05/2546",
+  "catatan": ""
+ },
+ {
+  "sektor": "PDB total",
+  "periode": "2026-Q1",
+  "pertumbuhan_persen": 5.61,
+  "basis": "y-on-y",
+  "sumber_url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8739639/bps-jelaskan-ekonomi-kuartal-iii-2026-bisa-tumbuh-5-47-jauh-di-atas-proyeksi",
+  "catatan": ""
+ },
+ {
+  "sektor": "PDB total",
+  "periode": "2026-Q2",
+  "pertumbuhan_persen": 5.29,
+  "basis": "y-on-y",
+  "sumber_url": "https://informasi.com/data/infrms-29619/ekonomi-ri-tumbuh-547-persen-pada-triwulan-2026-apa-penopangnya",
+  "catatan": ""
+ },
+ {
+  "sektor": "PDB total",
+  "periode": "2026-Q3",
+  "pertumbuhan_persen": 5.47,
+  "basis": "y-on-y",
+  "sumber_url": "https://www.bps.go.id/id/pressrelease/2026/11/05/169700/ekonomi-indonesia-triwulan-iii-2026-tumbuh-5-47-persen--y-on-y-.html",
+  "catatan": ""
+ }
+]

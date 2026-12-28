@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NussCorp AI Research — UMKM & Multi-Sektor Data Store</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #121932;
+      --card: #172040;
+      --border: #27345f;
+      --text: #eef2ff;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #22c55e;
+      --warn: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: linear-gradient(180deg, #090e1b 0%, #0f172a 100%);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 18px 60px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
+      padding: 20px 24px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0; font-size: 1.45rem; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 0.92rem; margin-top: 4px; }
+    .badge {
+      display: inline-block; padding: 5px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+      background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .tab {
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      padding: 9px 14px; border-radius: 10px; cursor: pointer; font-weight: 600; font-size: 0.88rem;
+    }
+    .tab.active { background: var(--accent); color: #07111e; border-color: var(--accent); }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1rem; color: var(--accent); }
+    .kpi { font-size: 1.55rem; font-weight: 700; margin: 4px 0; }
+    .muted { color: var(--muted); font-size: 0.85rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; background: var(--card); border-radius: 12px; overflow: hidden; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: #1e294e; color: #cbd5e1; font-weight: 600; }
+    a.dl {
+      display: inline-block; padding: 3px 8px; margin: 2px; border-radius: 6px;
+      background: rgba(34, 197, 94, 0.14); color: #86efac; text-decoration: none; font-size: 0.78rem;
+      border: 1px solid rgba(34, 197, 94, 0.3);
+    }
+    a.dl:hover { background: rgba(34, 197, 94, 0.28); }
+    pre {
+      background: #090e1c; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; overflow-x: auto; font-size: 0.8rem; color: #e2e8f0; max-height: 360px;
+    }
+    .row-form { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+    input, select {
+      flex: 1; min-width: 240px; padding: 10px 12px; border-radius: 10px;
+      background: #0b1226; border: 1px solid var(--border); color: var(--text); font-size: 0.92rem;
+    }
+    button.btn {
+      padding: 10px 16px; border-radius: 10px; border: 0; background: var(--accent2);
+      color: #052e16; font-weight: 700; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>NussCorp Research AI Model — Data Store & Pipeline Portal</h1>
+      <div class="sub">UMKM Indonesia (8 Sektor) + Sektor Besar (6 Sektor) · Looped Transformer (RoPE, MoE, KV-Cache, Continuous Batching, JEPA, REPA) · NVIDIA Build · 10 Matematika & Ekonomi</div>
+    </div>
+    <div>
+      <span class="badge" id="status-badge">Memuat status...</span>
+    </div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('pipeline', this)">Pipeline 11 Tahap & Looped Transformer</button>
+    <button class="tab" onclick="showTab('datasets', this)">Store Dataset (CSV / JSON / JSONL / XLSX)</button>
+    <button class="tab" onclick="showTab('asr', this)">ASR Indonesia UMKM & NVIDIA Build</button>
+    <button class="tab" onclick="showTab('router', this)">Human Agent Chatbot Routing Sektoral</button>
+    <button class="tab" onclick="showTab('math', this)">10 Matematika & Ekonomi Lanjutan</button>
+  </div>
+
+  <section id="tab-pipeline" class="panel active">
+    <div class="grid" id="pipeline-kpis"></div>
+    <div class="card">
+      <h3>Metrik Lengkap 11 Tahap & Arsitektur Looped Transformer</h3>
+      <pre id="pipeline-json">Memuat metrik...</pre>
+    </div>
+  </section>
+
+  <section id="tab-datasets" class="panel">
+    <div class="card">
+      <h3>Katalog Dataset Siap Unduh (4 Format: CSV, JSON, JSONL, XLSX)</h3>
+      <table>
+        <thead><tr><th>Dataset</th><th>Jumlah Baris</th><th>Unduh Format</th><th>Pratinjau API</th></tr></thead>
+        <tbody id="dataset-rows"></tbody>
+      </table>
+      <h3 style="margin-top:16px">Pratinjau Data</h3>
+      <pre id="dataset-preview">Klik "Lihat JSON" pada salah satu dataset di atas.</pre>
+    </div>
+  </section>
+
+  <section id="tab-asr" class="panel">
+    <div class="card">
+      <h3>Persiapan ASR Bahasa Indonesia UMKM & Tips (Pre-proses NVIDIA Build)</h3>
+      <p class="muted">Normalisasi ragam lisan ke teks baku, ekspansi angka/mata uang, spesifikasi 16kHz mono PCM16, serta status probe NVIDIA Nemotron.</p>
+      <div id="asr-list"></div>
+    </div>
+  </section>
+
+  <section id="tab-router" class="panel">
+    <div class="card">
+      <h3>Simulasi Routing Context Sektoral & Guardrail UU PDP</h3>
+      <div class="row-form">
+        <input id="route-input" value="omzet warung sembako saya Rp 15 juta tapi settlement QRIS telat, gmn solusinya?" placeholder="Masukkan pertanyaan pengguna UMKM / sektor besar..." />
+        <button class="btn" onclick="runRoute()">Uji Routing & Guardrail</button>
+      </div>
+      <pre id="route-output">Klik "Uji Routing & Guardrail" untuk memanggil /api/sector-route.</pre>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h3>14 Profil Konteks Sektoral (8 UMKM + 6 Sektor Besar)</h3>
+      <table>
+        <thead><tr><th>Sektor</th><th>Kategori</th><th>Kata Kunci Routing</th><th>Hook Matematika</th><th>Aturan Eskalasi Human Agent</th></tr></thead>
+        <tbody id="sector-table"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="tab-math" class="panel">
+    <div class="grid" id="math-cards"></div>
+  </section>
+</div>
+
+<script>
+function showTab(id, btn) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  btn.classList.add('active');
+}
+
+async function fetchJson(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(url + ' -> ' + r.status);
+  return r.json();
+}
+
+async function previewDataset(name) {
+  const data = await fetchJson('/api/datasets?name=' + encodeURIComponent(name) + '&limit=5');
+  document.getElementById('dataset-preview').textContent = JSON.stringify(data, null, 2);
+}
+
+async function runRoute() {
+  const q = document.getElementById('route-input').value;
+  const res = await fetch('/api/sector-route', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({query: q})
+  });
+  document.getElementById('route-output').textContent = JSON.stringify(await res.json(), null, 2);
+}
+
+async function boot() {
+  try {
+    const [health, metrics, catalog, mathRes, asrRes, secRes] = await Promise.all([
+      fetchJson('/api/health'),
+      fetchJson('/api/metrics'),
+      fetchJson('/api/datasets'),
+      fetchJson('/api/math'),
+      fetchJson('/api/datasets?name=asr_umkm_indonesia&limit=20'),
+      fetchJson('/api/sector-route')
+    ]);
+    document.getElementById('status-badge').textContent = `ONLINE · ${health.datasets_count} Dataset · ${health.pipeline_stages} Blok Metrik`;
+
+    const m = metrics.pipeline_11_tahap;
+    const lt = m['10_looped_transformer'] || {};
+    const cb = lt.continuous_batching || {};
+    const kpis = [
+      ['Pre-train Valid Loss', (m['1_pretrain_loss_valid'] || []).join(' → ')],
+      ['Mid-train Domain Loss', (m['4_midtrain_loss_domain'] || []).join(' → ')],
+      ['Post-train 14-Sektor Acc', m['5_posttraining']?.looped_routing_14sektor_akurasi_test ?? '-'],
+      ['Guardrail UU PDP', m['6_guardrail_uji_lulus'] ?? '-'],
+      ['RL Q-Learning Laba/Hari', 'Rp ' + (m['9_reinforcement_learning_laba_harian']?.q_learning_rp ?? '-')],
+      ['KV-Cache Decode (ms)', `${lt.cached_decode_ms ?? '-'} vs ${lt.uncached_ms ?? '-'}`],
+      ['Continuous Batch Eff.', `${cb.continuous_token_efficiency_pct ?? '-'}% (hemat ${cb.static_padding_waste_pct ?? '-'}%)`],
+      ['JEPA & REPA Cos Sim', `JEPA ${(lt.jepa_cosine_similarity_before_after || []).join('→')} | REPA ${(lt.repa_alignment_cosine_before_after || []).join('→')}`]
+    ];
+    document.getElementById('pipeline-kpis').innerHTML = kpis.map(([k, v]) =>
+      `<div class="card"><div class="muted">${k}</div><div class="kpi">${v}</div></div>`
+    ).join('');
+    document.getElementById('pipeline-json').textContent = JSON.stringify(metrics, null, 2);
+
+    const jsonList = catalog.catalog.json || [];
+    document.getElementById('dataset-rows').innerHTML = jsonList.map(item => {
+      const name = item.file.replace(/\.json$/, '');
+      return `<tr>
+        <td><b>${name}</b></td>
+        <td class="muted">4 format tersinkron</td>
+        <td>
+          <a class="dl" href="/dataset/csv/${name}.csv" download>CSV</a>
+          <a class="dl" href="/dataset/json/${name}.json" download>JSON</a>
+          <a class="dl" href="/dataset/jsonl/${name}.jsonl" download>JSONL</a>
+          <a class="dl" href="/dataset/xlsx/${name}.xlsx" download>XLSX</a>
+        </td>
+        <td><button class="tab" onclick="previewDataset('${name}')">Lihat JSON</button></td>
+      </tr>`;
+    }).join('');
+
+    document.getElementById('asr-list').innerHTML = `<table>
+      <thead><tr><th>ID</th><th>Sektor</th><th>Teks Lisan (Raw)</th><th>Normalisasi ASR Baku</th><th>Tips UMKM / Sektor</th><th>Sumber</th></tr></thead>
+      <tbody>${(asrRes.returned_rows || []).map(r => `<tr>
+        <td>${r.id}</td><td>${r.sektor}</td><td>${r.transcript_raw}</td>
+        <td>${r.transcript_normalized}</td><td>${r.tips_umkm_dan_sektoral}</td><td class="muted">${r.sumber}</td>
+      </tr>`).join('')}</tbody>
+    </table>`;
+
+    document.getElementById('sector-table').innerHTML = (secRes.profiles || []).map(p => `<tr>
+      <td><b>${p.nama}</b><div class="muted">${p.sector_id}</div></td>
+      <td>${p.kategori}</td>
+      <td class="muted">${Array.isArray(p.keywords) ? p.keywords.join(', ') : p.keywords}</td>
+      <td class="muted">${Array.isArray(p.math_hooks) ? p.math_hooks.join(', ') : p.math_hooks}</td>
+      <td>${p.escalate_if}</td>
+    </tr>`).join('');
+
+    const models = mathRes.models || {};
+    document.getElementById('math-cards').innerHTML = Object.entries(models).map(([k, v]) => `
+      <div class="card">
+        <h3>${v.nama}</h3>
+        <div class="muted" style="margin-bottom:8px">${v.rumus}</div>
+        <pre>${JSON.stringify(v, null, 2)}</pre>
+      </div>
+    `).join('');
+  } catch (err) {
+    document.getElementById('status-badge').textContent = 'Error memuat API: ' + err.message;
+  }
+}
+boot();
+</script>
+</body>
+</html>

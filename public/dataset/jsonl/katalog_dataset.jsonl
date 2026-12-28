@@ -1,0 +1,6 @@
+{"dataset": "NusaX sentimen Indonesia (github.com/IndoNLP/nusax)", "lisensi": "CC BY-SA (data), Apache-2.0 (kode), per README repo", "status": "DISERTAKAN", "catatan": "wajib atribusi; turunan berbagi serupa"}
+{"dataset": "Data sintetis paket ini", "lisensi": "CC BY-SA 4.0 (usulan)", "status": "DISERTAKAN", "catatan": "template, bukan data nyata"}
+{"dataset": "Wikipedia bahasa Indonesia", "lisensi": "CC BY-SA 4.0", "status": "kandidat", "catatan": "korpus pre-train"}
+{"dataset": "OpenStreetMap (POI usaha)", "lisensi": "ODbL 1.0", "status": "kandidat", "catatan": "bukan CC BY-SA; jangan dicampur tanpa telaah"}
+{"dataset": "data.go.id (Satu Data)", "lisensi": "cek per dataset", "status": "kandidat", "catatan": "lisensi belum saya periksa"}
+{"dataset": "Publikasi BPS", "lisensi": "cek ketentuan pakai BPS", "status": "angka dikutip saja", "catatan": "sebutkan sumber"}

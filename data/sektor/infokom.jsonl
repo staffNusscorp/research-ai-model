@@ -1,0 +1,144 @@
+{"text": "saya mau pesan aplikasi kasir untuk besok makasih", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan jasa situs web, saya ambil sore", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal aplikasi kasir biar untung?", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok paket internet saya belum beres juga, kecewa", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok jasa situs web saya belum beres juga, kecewa makasih", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, jasa situs web kena berapa ya?", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, aplikasi kasir kena berapa ya?", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, aplikasi kasir yang saya terima mengecewakan", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur jasa situs web? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, paket internet yang saya terima mengecewakan makasih", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, paket internet kena berapa ya?", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, paket internet yang saya terima mengecewakan", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok jasa situs web saya belum beres juga, kecewa", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga aplikasi kasir hari ini?", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok aplikasi kasir saya belum beres juga, kecewa makasih", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur jasa situs web?", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal jasa situs web biar untung? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur paket internet? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan jasa situs web untuk besok makasih", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, jasa situs web yang saya terima mengecewakan", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal paket internet biar untung?", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan jasa situs web, saya ambil sore makasih", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, paket internet yang saya terima mengecewakan", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok aplikasi kasir saya belum beres juga, kecewa", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur paket internet?", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, paket internet kena berapa ya?", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga jasa situs web hari ini? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur aplikasi kasir? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, jasa situs web yang saya terima mengecewakan", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal aplikasi kasir biar untung? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan aplikasi kasir, saya ambil sore", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, aplikasi kasir kena berapa ya? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan aplikasi kasir, saya ambil sore", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "paket internet yang saya terima mengecewakan", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur aplikasi kasir?", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "paket internet yang saya terima mengecewakan makasih", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan jasa situs web, saya ambil sore makasih", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, jasa situs web kena berapa ya? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, aplikasi kasir kena berapa ya?", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "aplikasi kasir yang saya terima mengecewakan", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal jasa situs web biar untung?", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga paket internet hari ini? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan jasa situs web, saya ambil sore makasih", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal aplikasi kasir biar untung?", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal paket internet biar untung? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok jasa situs web saya belum beres juga, kecewa", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, paket internet kena berapa ya? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok jasa situs web saya belum beres juga, kecewa makasih", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, paket internet kena berapa ya?", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok paket internet saya belum beres juga, kecewa", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, aplikasi kasir yang saya terima mengecewakan", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan jasa situs web, saya ambil sore", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga aplikasi kasir hari ini?", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga paket internet hari ini?", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, aplikasi kasir yang saya terima mengecewakan makasih", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan paket internet, saya ambil sore", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga aplikasi kasir hari ini? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal aplikasi kasir biar untung? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur jasa situs web?", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan paket internet untuk besok", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "jasa situs web yang saya terima mengecewakan makasih", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan aplikasi kasir, saya ambil sore", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, jasa situs web yang saya terima mengecewakan makasih", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "jasa situs web yang saya terima mengecewakan", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, aplikasi kasir kena berapa ya?", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga jasa situs web hari ini? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga jasa situs web hari ini?", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal paket internet biar untung? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal paket internet biar untung?", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, aplikasi kasir yang saya terima mengecewakan makasih", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga paket internet hari ini? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan aplikasi kasir untuk besok makasih", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, aplikasi kasir kena berapa ya? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan aplikasi kasir untuk besok", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga paket internet hari ini? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal paket internet biar untung?", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan jasa situs web untuk besok", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan paket internet untuk besok makasih", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal aplikasi kasir biar untung? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur aplikasi kasir?", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan aplikasi kasir, saya ambil sore makasih", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok aplikasi kasir saya belum beres juga, kecewa makasih", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, jasa situs web kena berapa ya? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan jasa situs web, saya ambil sore", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur paket internet? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga jasa situs web hari ini? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan paket internet, saya ambil sore makasih", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok aplikasi kasir saya belum beres juga, kecewa makasih", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan jasa situs web untuk besok makasih", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok aplikasi kasir saya belum beres juga, kecewa", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, jasa situs web kena berapa ya?", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan aplikasi kasir, saya ambil sore makasih", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur paket internet? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan aplikasi kasir untuk besok makasih", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan jasa situs web untuk besok", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok jasa situs web saya belum beres juga, kecewa makasih", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, aplikasi kasir kena berapa ya? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal jasa situs web biar untung? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga paket internet hari ini?", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur paket internet?", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, ada saran soal jasa situs web biar untung?", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan paket internet, saya ambil sore", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal jasa situs web biar untung? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur aplikasi kasir?", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan aplikasi kasir untuk besok", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok paket internet saya belum beres juga, kecewa", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "aplikasi kasir yang saya terima mengecewakan makasih", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan paket internet untuk besok makasih", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga paket internet hari ini?", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, tolong siapkan paket internet, saya ambil sore makasih", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok paket internet saya belum beres juga, kecewa makasih", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan aplikasi kasir, saya ambil sore makasih", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, jasa situs web yang saya terima mengecewakan makasih", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, bagaimana cara mengatur aplikasi kasir? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kak, jasa situs web kena berapa ya?", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan jasa situs web untuk besok", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, paket internet kena berapa ya? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, berapa harga jasa situs web hari ini?", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur jasa situs web?", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kok paket internet saya belum beres juga, kecewa makasih", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan paket internet untuk besok", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal paket internet biar untung? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "kok paket internet saya belum beres juga, kecewa makasih", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "ada saran soal jasa situs web biar untung?", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur aplikasi kasir? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, saya mau pesan aplikasi kasir untuk besok", "sektor": "infokom", "intent": "pesan", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kak, paket internet kena berapa ya? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga aplikasi kasir hari ini? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur jasa situs web? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, bagaimana cara mengatur jasa situs web? makasih", "sektor": "infokom", "intent": "minta_saran", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan paket internet untuk besok", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga jasa situs web hari ini?", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "tolong siapkan paket internet, saya ambil sore", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "berapa harga aplikasi kasir hari ini? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok jasa situs web saya belum beres juga, kecewa", "sektor": "infokom", "intent": "komplain", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "saya mau pesan paket internet untuk besok makasih", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, berapa harga aplikasi kasir hari ini?", "sektor": "infokom", "intent": "tanya_harga", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, kok aplikasi kasir saya belum beres juga, kecewa", "sektor": "infokom", "intent": "komplain", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, ada saran soal aplikasi kasir biar untung?", "sektor": "infokom", "intent": "minta_saran", "item": "aplikasi kasir", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, tolong siapkan paket internet, saya ambil sore makasih", "sektor": "infokom", "intent": "pesan", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "permisi, saya mau pesan jasa situs web untuk besok makasih", "sektor": "infokom", "intent": "pesan", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "bagaimana cara mengatur paket internet?", "sektor": "infokom", "intent": "minta_saran", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, kak, jasa situs web kena berapa ya? makasih", "sektor": "infokom", "intent": "tanya_harga", "item": "jasa situs web", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
+{"text": "halo, paket internet yang saya terima mengecewakan makasih", "sektor": "infokom", "intent": "komplain", "item": "paket internet", "sumber": "sintetis-template", "lisensi": "CC BY-SA 4.0"}
