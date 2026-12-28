@@ -208,6 +208,14 @@ def build_all_exports() -> Dict[str, int]:
     if Path("hasil/retrain_non_atika88_eval.json").exists():
         rn = json.loads(Path("hasil/retrain_non_atika88_eval.json").read_text(encoding="utf-8"))
         D["retrain_non_atika88_quantized"] = rn.get("after_retraining_quantized", [])
+    if Path("hasil/full_duplex_training_eval.json").exists():
+        fd = json.loads(Path("hasil/full_duplex_training_eval.json").read_text(encoding="utf-8"))
+        D["full_duplex_training_eval"] = [{"metrik": k, "nilai": _flatten_val(v)} for k, v in fd.items()]
+    if Path("hasil/tts_prosody_audit.json").exists():
+        pa = json.loads(Path("hasil/tts_prosody_audit.json").read_text(encoding="utf-8"))
+        D["tts_prosody_full_duplex_audit"] = [{"metrik": k, "nilai": _flatten_val(v)} for k, v in pa.items()]
+    if Path("data/asr_research/tts_prosody_full_duplex_manifest.jsonl").exists():
+        D["tts_prosody_full_duplex_manifest"] = _read_jsonl("data/asr_research/tts_prosody_full_duplex_manifest.jsonl")
 
     for x in ("csv", "json", "jsonl", "xlsx"):
         os.makedirs("dataset/" + x, exist_ok=True)

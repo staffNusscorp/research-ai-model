@@ -1,0 +1,54 @@
+[
+ {
+  "metrik": "model",
+  "nilai": "FullDuplexTurnAndProsodyNet (20ms streaming frames, 16kHz no-denoise)"
+ },
+ {
+  "metrik": "total_20ms_frame_samples",
+  "nilai": 688
+ },
+ {
+  "metrik": "splits",
+  "nilai": "{\"train\": 481, \"valid\": 103, \"test\": 104}"
+ },
+ {
+  "metrik": "train_time_sec",
+  "nilai": 0.794
+ },
+ {
+  "metrik": "streaming_frame_ms",
+  "nilai": 20
+ },
+ {
+  "metrik": "inference_ms_per_20ms_frame",
+  "nilai": 0.097
+ },
+ {
+  "metrik": "streaming_rtf",
+  "nilai": 0.00485
+ },
+ {
+  "metrik": "barge_in_detection_budget_ms",
+  "nilai": 40.0
+ },
+ {
+  "metrik": "before_training",
+  "nilai": "{\"test_turn_accuracy\": 0.2115, \"test_turn_f1_macro\": 0.1829, \"test_pause_mae_ms\": 77.25, \"test_pitch_mae_hz\": 0.686}"
+ },
+ {
+  "metrik": "after_training_quantized",
+  "nilai": "[{\"scheme\": \"FP32_Baseline\", \"bits_per_weight\": 32.0, \"test_turn_accuracy\": 1.0, \"test_turn_f1_macro\": 1.0, \"test_pause_mae_ms\": 4.29, \"test_pitch_mae_hz\": 0.078}, {\"scheme\": \"Q4_K_M\", \"bits_per_weight\": 5.411, \"test_turn_accuracy\": 1.0, \"test_turn_f1_macro\": 1.0, \"test_pause_mae_ms\": 4.28, \"test_pitch_mae_hz\": 0.105}, {\"scheme\": \"FP4_FP8_Mixed\", \"bits_per_weight\": 5.109, \"test_turn_accuracy\": 1.0, \"test_turn_f1_macro\": 1.0, \"test_pause_mae_ms\": 4.42, \"test_pitch_mae_hz\": 0.103}, {\"scheme\": \"NVFP4\", \"bits_per_weight\": 4.784, \"test_turn_accuracy\": 1.0, \"test_turn_f1_macro\": 1.0, \"test_pause_mae_ms\": 4.64, \"test_pitch_mae_hz\": 0.274}]"
+ },
+ {
+  "metrik": "learned_punct_prosody_profiles",
+  "nilai": "{\"mid_clause\": {\"predicted_state\": \"SPEAKING_ACTIVE\", \"pause_ms\": 0, \"pitch_hz\": 0, \"rate_pct\": -4}, \"comma\": {\"predicted_state\": \"COMMA_HOLD_PAUSE\", \"pause_ms\": 122, \"pitch_hz\": 0, \"rate_pct\": -4}, \"period\": {\"predicted_state\": \"TURN_YIELD_END\", \"pause_ms\": 230, \"pitch_hz\": -2, \"rate_pct\": -4}, \"question\": {\"predicted_state\": \"TURN_YIELD_END\", \"pause_ms\": 336, \"pitch_hz\": 4, \"rate_pct\": -4}, \"exclamation\": {\"predicted_state\": \"USER_BARGE_IN_INTERRUPT\", \"pause_ms\": 41, \"pitch_hz\": 2, \"rate_pct\": -2}, \"backchannel\": {\"predicted_state\": \"BACKCHANNEL_ACK\", \"pause_ms\": 128, \"pitch_hz\": 1, \"rate_pct\": -3}}"
+ },
+ {
+  "metrik": "checkpoint_path",
+  "nilai": "hasil/checkpoints/full_duplex_turn_prosody.pt"
+ },
+ {
+  "metrik": "checkpoint_kb",
+  "nilai": 25.81
+ }
+]

@@ -119,18 +119,57 @@ def probe_cosmos3_nano_and_omni(sample_wav: Path) -> Dict:
     return out
 
 
+def _collect_legacy_synth(seen_text_keys: set, candidates: List[Dict]) -> None:
+    """Fallback synthesizer when refreshed full-duplex prosody manifest does not exist."""
+    to_synth: List[Dict] = []
+    for sec_file in sorted(Path("data/sektor").glob("*.jsonl")):
+        rows = [json.loads(l) for l in sec_file.read_text(encoding="utf-8").splitlines() if l.strip()]
+        picked = 0
+        for r in rows:
+            tk = _norm_text_key(r["text"])
+            if tk in seen_text_keys:
+                continue
+            seen_text_keys.add(tk)
+            picked += 1
+            to_synth.append({"id": f"syn_{r['sektor']}_{picked:02d}", "text": r["text"], "sub_context": "03_umkm_8sektor_sintetis", "sector": r["sektor"], "context": f"sintetis_8sektor_{r['intent']}", "dataset_origin": "sintetis_8sektor", "split": "train" if picked == 1 else "valid"})
+            if picked >= 2:
+                break
+
+    async def _run_tts():
+        for idx, item in enumerate(to_synth):
+            voice = "id-ID-GadisNeural" if idx % 2 == 0 else "id-ID-ArdiNeural"
+            dst = CANDIDATE_DIR / item["sub_context"] / f"{item['id']}.wav"
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            if not dst.exists() or dst.stat().st_size < 1000:
+                tmp = dst.with_suffix(".tmp.mp3")
+                item["speaker_id"] = await _synth_clip(item["text"], voice, tmp)
+                _to_wav_16k_mono_nodenoise(tmp.read_bytes(), dst, ".mp3")
+                tmp.unlink(missing_ok=True)
+            else:
+                item["speaker_id"] = voice
+
+    asyncio.run(_run_tts())
+    for item in to_synth:
+        candidates.append({"id": item["id"], "text": item["text"], "language": "id", "speaker_id": item["speaker_id"], "cand_path": CANDIDATE_DIR / item["sub_context"] / f"{item['id']}.wav", "sub_context": item["sub_context"], "sector": item["sector"], "context": item["context"], "source": "synthetic_tts", "status_sintetis": "SINTETIS", "dataset_origin": item["dataset_origin"], "split": item["split"]})
+
+
 def collect_all_candidates() -> List[Dict]:
     CANDIDATE_DIR.mkdir(parents=True, exist_ok=True)
     candidates: List[Dict] = []
     seen_text_keys = set()
 
-    # 1. Existing 46 curated WAVs from audio_asr_trained_dataset.jsonl
+    prosody_fd_man = Path("data/asr_research/tts_prosody_full_duplex_manifest.jsonl")
+    use_refreshed_fd = prosody_fd_man.exists()
+
+    # 1. Human recordings (01 Atika88 baseline + 02 FLEURS id_id) from audio_asr_trained_dataset.jsonl
     existing_jsonl = Path("data/asr_research/audio_asr_trained_dataset.jsonl")
     if existing_jsonl.exists():
         for line in existing_jsonl.read_text(encoding="utf-8").splitlines():
             if not line.strip():
                 continue
             r = json.loads(line)
+            if use_refreshed_fd and r.get("status_sintetis") != "MANUSIA_ASLI":
+                continue
             src_wav = Path(r["wav_path"])
             if not src_wav.exists():
                 # Check if already promoted to audio_wav_qc
@@ -167,155 +206,9 @@ def collect_all_candidates() -> List[Dict]:
                 }
             )
 
-    # 2. Additional text-to-WAV across ALL remaining project text datasets & sectors
-    to_synth: List[Dict] = []
-
-    # 2a. 8 UMKM sectors (2 additional unique utterances per sector from sintetis_8sektor)
-    for sec_file in sorted(Path("data/sektor").glob("*.jsonl")):
-        rows = [json.loads(l) for l in sec_file.read_text(encoding="utf-8").splitlines() if l.strip()]
-        picked = 0
-        for r in rows:
-            tk = _norm_text_key(r["text"])
-            if tk in seen_text_keys:
-                continue
-            seen_text_keys.add(tk)
-            picked += 1
-            to_synth.append(
-                {
-                    "id": f"syn_{r['sektor']}_{picked:02d}",
-                    "text": r["text"],
-                    "sub_context": "03_umkm_8sektor_sintetis",
-                    "sector": r["sektor"],
-                    "context": f"sintetis_8sektor_{r['intent']}",
-                    "dataset_origin": "sintetis_8sektor",
-                    "split": "train" if picked == 1 else "valid",
-                }
-            )
-            if picked >= 2:
-                break
-
-    # 2b. 6 Sektor Besar + Human Agent Chatbot Escalation (from chatbot_dialog_sektoral.jsonl)
-    chat_rows = [json.loads(l) for l in Path("data/chatbot_sektoral/chatbot_dialog_sektoral.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
-    for r in chat_rows:
-        if r["kategori_skala"] != "sektor_besar":
-            continue
-        tk = _norm_text_key(r["user_query"])
-        if tk in seen_text_keys:
-            continue
-        seen_text_keys.add(tk)
-        to_synth.append(
-            {
-                "id": r["id"],
-                "text": r["user_query"],
-                "sub_context": "04_sektor_besar_human_agent_chatbot",
-                "sector": r["routed_sector"],
-                "context": "human_agent_escalation" if r["escalate_to_human"] else "chatbot_routing",
-                "dataset_origin": "chatbot_dialog_sektoral",
-                "split": "test" if "eskalasi" in r["id"] else "train",
-            }
-        )
-
-    # 2c. NusaX Sentimen (6 stratified samples: 2 pos, 2 neu, 2 neg)
-    nusax_tr = list(csv.DictReader(open("data/nusax/train.csv", encoding="utf-8")))
-    for lbl in ("positive", "neutral", "negative"):
-        cnt = 0
-        for r in nusax_tr:
-            if r["label"] != lbl or len(r["text"]) > 160:
-                continue
-            tk = _norm_text_key(r["text"])
-            if tk in seen_text_keys:
-                continue
-            seen_text_keys.add(tk)
-            cnt += 1
-            to_synth.append(
-                {
-                    "id": f"nusax_{lbl}_{cnt:02d}",
-                    "text": r["text"],
-                    "sub_context": "05_nusax_alignment_ekonomi",
-                    "sector": "umkm_umum",
-                    "context": f"nusax_sentimen_{lbl}",
-                    "dataset_origin": "nusax_sentimen_cc_by_sa",
-                    "split": "train" if cnt == 1 else "test",
-                }
-            )
-            if cnt >= 2:
-                break
-
-    # 2d. Alignment DPO chosen responses + Economics/Math 10 spoken summaries
-    dpo_rows = [json.loads(l) for l in Path("data/preferensi_dpo_sintetis.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
-    for i, r in enumerate(dpo_rows[:3], 1):
-        tk = _norm_text_key(r["chosen"])
-        if tk not in seen_text_keys:
-            seen_text_keys.add(tk)
-            to_synth.append(
-                {
-                    "id": f"align_chosen_{i:02d}",
-                    "text": r["chosen"],
-                    "sub_context": "05_nusax_alignment_ekonomi",
-                    "sector": "umkm_umum",
-                    "context": "alignment_dpo_chosen",
-                    "dataset_origin": "preferensi_dpo_sintetis",
-                    "split": "valid",
-                }
-            )
-
-    econ_summaries = [
-        ("econ_sam_cagr_01", "Total UMKM lintas sektor mencapai lima puluh enam koma enam delapan juta unit dengan SAM delapan belas koma nol dua triliun rupiah.", "sam_cagr"),
-        ("econ_leontief_02", "Stimulus sepuluh triliun rupiah pada model Leontief delapan sektor menghasilkan total pengganda output dua puluh satu koma sembilan tiga triliun rupiah.", "math_econ_10"),
-        ("econ_kalman_03", "Estimasi Kalman Filter untuk pertumbuhan PDB Indonesia triwulan tiga tahun dua ribu dua puluh enam berada di kisaran lima koma empat tujuh persen.", "pdb_sektor_2025_2026"),
-    ]
-    for eid, etxt, eorg in econ_summaries:
-        tk = _norm_text_key(etxt)
-        if tk not in seen_text_keys:
-            seen_text_keys.add(tk)
-            to_synth.append(
-                {
-                    "id": eid,
-                    "text": etxt,
-                    "sub_context": "05_nusax_alignment_ekonomi",
-                    "sector": "umkm_umum",
-                    "context": "ekonomi_matematika_10",
-                    "dataset_origin": eorg,
-                    "split": "test",
-                }
-            )
-
-    # Synthesize missing candidate WAVs cleanly without denoise
-    async def _run_tts():
-        for idx, item in enumerate(to_synth):
-            voice = "id-ID-GadisNeural" if idx % 2 == 0 else "id-ID-ArdiNeural"
-            dst = CANDIDATE_DIR / item["sub_context"] / f"{item['id']}.wav"
-            dst.parent.mkdir(parents=True, exist_ok=True)
-            if not dst.exists() or dst.stat().st_size < 1000:
-                tmp = dst.with_suffix(".tmp.mp3")
-                v_used = await _synth_clip(item["text"], voice, tmp)
-                _to_wav_16k_mono_nodenoise(tmp.read_bytes(), dst, ".mp3")
-                if tmp.exists():
-                    tmp.unlink()
-                item["speaker_id"] = v_used
-                await asyncio.sleep(0.35)
-            else:
-                item["speaker_id"] = voice
-
-    print(f"Synthesizing {len(to_synth)} new text-to-WAV clips (NO denoise)...", flush=True)
-    asyncio.run(_run_tts())
-    for item in to_synth:
-        candidates.append(
-            {
-                "id": item["id"],
-                "text": item["text"],
-                "language": "id",
-                "speaker_id": item["speaker_id"],
-                "cand_path": CANDIDATE_DIR / item["sub_context"] / f"{item['id']}.wav",
-                "sub_context": item["sub_context"],
-                "sector": item["sector"],
-                "context": item["context"],
-                "source": "synthetic_tts",
-                "status_sintetis": "SINTETIS",
-                "dataset_origin": item["dataset_origin"],
-                "split": item["split"],
-            }
-        )
+    # 2. Legacy text-to-WAV fallback (only when refreshed prosody/full-duplex manifest is absent)
+    if not use_refreshed_fd:
+        _collect_legacy_synth(seen_text_keys, candidates)
     # 3. OpenSLR 41 Javanese (CC BY-SA 4.0) - NON-Atika88 human recordings
     slr_idx_p = Path("data/asr_research/openslr41_javanese_full_index.jsonl")
     slr_wav_dir = FINAL_WAV_DIR / "06_human_openslr41_javanese_ccbysa"
@@ -354,36 +247,60 @@ def collect_all_candidates() -> List[Dict]:
                 }
             )
 
-    # 4. PyTorch NeuralMelTTS + Clear Indonesian Speech (07_tts_mudah_dipahami_umkm_sintetis)
-    tts_man_p = Path("data/asr_research/tts_clear_trained_manifest.jsonl")
-    tts_cand_dir = CANDIDATE_DIR / "07_tts_mudah_dipahami_umkm_sintetis"
-    if tts_man_p.exists():
-        tts_rows = [json.loads(ln) for ln in tts_man_p.read_text(encoding="utf-8").splitlines() if ln.strip()]
-        for idx_t, r in enumerate(tts_rows):
-            swf = Path(r["audio_filepath"])
-            cw = tts_cand_dir / swf.name
-            cw.parent.mkdir(parents=True, exist_ok=True)
-            if swf.exists() and (not cw.exists() or swf.stat().st_mtime > cw.stat().st_mtime):
-                shutil.copy2(swf, cw)
+    # 4. Crisp Prosody + Full-Duplex Dialog WAVs (replaces all legacy/robotic TTS across 03, 04, 05, 07, 08)
+    if use_refreshed_fd:
+        fd_rows = [json.loads(ln) for ln in prosody_fd_man.read_text(encoding="utf-8").splitlines() if ln.strip()]
+        for r in fd_rows:
+            cw = Path(r["cand_path"])
             if not cw.exists():
                 continue
-            seen_text_keys.add(_norm_text_key(r["text_ref"]))
+            seen_text_keys.add(_norm_text_key(r["text_spoken"]))
             candidates.append(
                 {
                     "id": r["id"],
-                    "text": r["text_ref"],
+                    "text": r["text_spoken"],
                     "language": "id",
                     "speaker_id": r["speaker_id"],
                     "cand_path": cw,
-                    "sub_context": "07_tts_mudah_dipahami_umkm_sintetis",
+                    "sub_context": r["sub_context"],
                     "sector": r["sector"],
-                    "context": "tts_trained_atau_mudah_dipahami",
+                    "context": r["context"],
                     "source": "synthetic_tts",
-                    "status_sintetis": r["jenis_tts"],
-                    "dataset_origin": "NeuralMelTTS_&_Clear_Indonesian_TTS",
-                    "split": "test" if idx_t % 4 == 3 else "train",
+                    "status_sintetis": r.get("status_sintetis", "SINTETIS"),
+                    "dataset_origin": r["dataset_origin"],
+                    "split": r.get("split", "train"),
                 }
             )
+    else:
+        tts_man_p = Path("data/asr_research/tts_clear_trained_manifest.jsonl")
+        tts_cand_dir = CANDIDATE_DIR / "07_tts_mudah_dipahami_umkm_sintetis"
+        if tts_man_p.exists():
+            tts_rows = [json.loads(ln) for ln in tts_man_p.read_text(encoding="utf-8").splitlines() if ln.strip()]
+            for idx_t, r in enumerate(tts_rows):
+                swf = Path(r["audio_filepath"])
+                cw = tts_cand_dir / swf.name
+                cw.parent.mkdir(parents=True, exist_ok=True)
+                if swf.exists() and (not cw.exists() or swf.stat().st_mtime > cw.stat().st_mtime):
+                    shutil.copy2(swf, cw)
+                if not cw.exists():
+                    continue
+                seen_text_keys.add(_norm_text_key(r["text_ref"]))
+                candidates.append(
+                    {
+                        "id": r["id"],
+                        "text": r["text_ref"],
+                        "language": "id",
+                        "speaker_id": r["speaker_id"],
+                        "cand_path": cw,
+                        "sub_context": "07_tts_mudah_dipahami_umkm_sintetis",
+                        "sector": r["sector"],
+                        "context": "tts_trained_atau_mudah_dipahami",
+                        "source": "synthetic_tts",
+                        "status_sintetis": r["jenis_tts"],
+                        "dataset_origin": "NeuralMelTTS_&_Clear_Indonesian_TTS",
+                        "split": "test" if idx_t % 4 == 3 else "train",
+                    }
+                )
 
     return candidates
 

@@ -1,11 +1,11 @@
 {
   "non_atika88_guaranteed": true,
   "atika88_clips_used": 0,
-  "total_non_atika88_wav_clips": 217,
+  "total_non_atika88_wav_clips": 229,
   "splits": {
-    "train": 143,
-    "valid": 31,
-    "test": 43
+    "train": 151,
+    "valid": 33,
+    "test": 45
   },
   "classes": [
     "indonesian_human_nc",
@@ -17,45 +17,45 @@
     "indonesian_human_nc": 96,
     "indonesian_human_open": 11,
     "javanese_human_ccbysa": 40,
-    "synthetic_umkm_clear_tts": 70
+    "synthetic_umkm_clear_tts": 82
   },
   "before_retraining": {
-    "test_ce_loss": 1.3742,
-    "test_accuracy": 0.1628,
-    "test_f1_macro": 0.11
+    "test_ce_loss": 1.3824,
+    "test_accuracy": 0.1333,
+    "test_f1_macro": 0.0833
   },
   "after_retraining_quantized": [
     {
       "scheme": "FP32_Baseline",
       "bits_per_weight": 32.0,
-      "test_ce_loss": 0.571,
-      "test_accuracy": 0.907,
-      "test_f1_macro": 0.8737,
+      "test_ce_loss": 0.2302,
+      "test_accuracy": 0.9333,
+      "test_f1_macro": 0.9308,
       "acc_retention_pct": 100.0
     },
     {
       "scheme": "Q4_K_M",
       "bits_per_weight": 5.252,
-      "test_ce_loss": 0.5342,
-      "test_accuracy": 0.907,
-      "test_f1_macro": 0.8737,
+      "test_ce_loss": 0.2128,
+      "test_accuracy": 0.9333,
+      "test_f1_macro": 0.9308,
       "acc_retention_pct": 100.0
     },
     {
       "scheme": "FP4_FP8_Mixed",
       "bits_per_weight": 6.181,
-      "test_ce_loss": 0.5702,
-      "test_accuracy": 0.907,
-      "test_f1_macro": 0.8737,
+      "test_ce_loss": 0.2287,
+      "test_accuracy": 0.9333,
+      "test_f1_macro": 0.9293,
       "acc_retention_pct": 100.0
     },
     {
       "scheme": "NVFP4",
       "bits_per_weight": 4.708,
-      "test_ce_loss": 0.586,
-      "test_accuracy": 0.9302,
+      "test_ce_loss": 0.2138,
+      "test_accuracy": 0.9333,
       "test_f1_macro": 0.9308,
-      "acc_retention_pct": 102.56
+      "acc_retention_pct": 100.0
     }
   ],
   "checkpoint_path": "hasil/checkpoints/acoustic_non_atika88_retrained.pt",
