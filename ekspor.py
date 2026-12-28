@@ -165,6 +165,17 @@ def build_all_exports() -> Dict[str, int]:
         D["pipeline_11_tahap_metrik"] = [
             {"tahap": k, "nilai_json": json.dumps(v, ensure_ascii=False)} for k, v in met.items()
         ]
+    if Path("hasil/quantized_checkpoints_eval.json").exists():
+        qc = json.loads(Path("hasil/quantized_checkpoints_eval.json").read_text(encoding="utf-8"))
+        D["quantized_checkpoints_eval"] = qc.get("evaluations", [])
+        D["quantized_checkpoints_layers"] = qc.get("layers", [])
+    if Path("data/asr_research/audio_asr_trained_dataset.jsonl").exists():
+        D["audio_asr_trained_dataset"] = _read_jsonl("data/asr_research/audio_asr_trained_dataset.jsonl")
+    if Path("hasil/audio_asr_eval.json").exists():
+        ae = json.loads(Path("hasil/audio_asr_eval.json").read_text(encoding="utf-8"))
+        D["audio_asr_eval_summary"] = [
+            {"metrik": k, "nilai": _flatten_val(v)} for k, v in ae.items()
+        ]
 
     for x in ("csv", "json", "jsonl", "xlsx"):
         os.makedirs("dataset/" + x, exist_ok=True)
@@ -207,12 +218,14 @@ def build_all_exports() -> Dict[str, int]:
         counts[n] = len(rows)
         print(n, len(rows))
 
-    # Sync datasets + non-secret JSON results into public/ for Vercel Static + Serverless APIs
+    # Sync datasets + non-secret JSON results + WAV clips into public/ for Vercel Static + Serverless APIs
     import shutil
     for fmt in ("csv", "json", "jsonl", "xlsx"):
         shutil.copytree(f"dataset/{fmt}", f"public/dataset/{fmt}", dirs_exist_ok=True)
+    if Path("data/asr_audio_wav").exists():
+        shutil.copytree("data/asr_audio_wav", "public/dataset/wav", dirs_exist_ok=True)
     Path("public/hasil").mkdir(parents=True, exist_ok=True)
-    for fn in ("metrik.json", "nvidia_status.json", "math_econ_10.json"):
+    for fn in ("metrik.json", "nvidia_status.json", "math_econ_10.json", "quantized_checkpoints_eval.json", "audio_asr_eval.json"):
         src = Path("hasil") / fn
         if src.exists():
             shutil.copy2(src, Path("public/hasil") / fn)

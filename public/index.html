@@ -89,8 +89,9 @@
 
   <div class="tabs">
     <button class="tab active" onclick="showTab('pipeline', this)">Pipeline 11 Tahap & Looped Transformer</button>
+    <button class="tab" onclick="showTab('quant', this)">Quantized Checkpoints (Q4_K_M / FP4+FP8 / NVFP4)</button>
     <button class="tab" onclick="showTab('datasets', this)">Store Dataset (CSV / JSON / JSONL / XLSX)</button>
-    <button class="tab" onclick="showTab('asr', this)">ASR Indonesia UMKM & NVIDIA Build</button>
+    <button class="tab" onclick="showTab('asr', this)">ASR Audio WAV (No Denoise) & NVIDIA Build</button>
     <button class="tab" onclick="showTab('router', this)">Human Agent Chatbot Routing Sektoral</button>
     <button class="tab" onclick="showTab('math', this)">10 Matematika & Ekonomi Lanjutan</button>
   </div>
@@ -100,6 +101,19 @@
     <div class="card">
       <h3>Metrik Lengkap 11 Tahap & Arsitektur Looped Transformer</h3>
       <pre id="pipeline-json">Memuat metrik...</pre>
+    </div>
+  </section>
+
+  <section id="tab-quant" class="panel">
+    <div class="card">
+      <h3>Evaluasi Checkpoints Terkuantisasi: FP32 vs Q4_K_M vs FP4 + FP8 Mixed vs NVFP4</h3>
+      <p class="muted">Perbandingan kompresi bit-per-parameter, SNR rekonstruksi bobot, perplexity LM, F1 sentimen, akurasi routing 14 sektor, dan margin DPO.</p>
+      <table>
+        <thead><tr><th>Format</th><th>Bits/Param</th><th>Ukuran (KB)</th><th>Kompresi</th><th>SNR (dB)</th><th>Perplexity</th><th>Sentimen F1</th><th>Routing 14-Sektor</th><th>Retensi Sektor</th><th>DPO Gap</th></tr></thead>
+        <tbody id="quant-rows"></tbody>
+      </table>
+      <h3 style="margin-top:16px">Evaluasi Audio Classifier Terkuantisasi & faster-whisper (Tanpa Denoise)</h3>
+      <pre id="audio-eval-json">Memuat evaluasi audio...</pre>
     </div>
   </section>
 
@@ -117,8 +131,10 @@
 
   <section id="tab-asr" class="panel">
     <div class="card">
-      <h3>Persiapan ASR Bahasa Indonesia UMKM & Tips (Pre-proses NVIDIA Build)</h3>
-      <p class="muted">Normalisasi ragam lisan ke teks baku, ekspansi angka/mata uang, spesifikasi 16kHz mono PCM16, serta status probe NVIDIA Nemotron.</p>
+      <h3>Korpus Audio WAV Bahasa Indonesia (16kHz Mono PCM, Tanpa Denoise)</h3>
+      <p class="muted">Gabungan manusia asli CC BY 4.0 (Atika88 11-Class & Google FLEURS id_id) + UMKM SINTETIS (edge-tts) tanpa denoise, dievaluasi dengan faster-whisper tiny.</p>
+      <div id="audio-wav-list" style="margin-bottom:16px"></div>
+      <h3>Normalisasi Teks ASR UMKM & Tips (Pre-proses NVIDIA Build)</h3>
       <div id="asr-list"></div>
     </div>
   </section>
@@ -177,12 +193,13 @@ async function runRoute() {
 
 async function boot() {
   try {
-    const [health, metrics, catalog, mathRes, asrRes, secRes] = await Promise.all([
+    const [health, metrics, catalog, mathRes, asrRes, wavRes, secRes] = await Promise.all([
       fetchJson('/api/health'),
       fetchJson('/api/metrics'),
       fetchJson('/api/datasets'),
       fetchJson('/api/math'),
       fetchJson('/api/datasets?name=asr_umkm_indonesia&limit=20'),
+      fetchJson('/api/datasets?name=audio_asr_trained_dataset&limit=50').catch(() => ({returned_rows: []})),
       fetchJson('/api/sector-route')
     ]);
     document.getElementById('status-badge').textContent = `ONLINE · ${health.datasets_count} Dataset · ${health.pipeline_stages} Blok Metrik`;
@@ -204,6 +221,29 @@ async function boot() {
       `<div class="card"><div class="muted">${k}</div><div class="kpi">${v}</div></div>`
     ).join('');
     document.getElementById('pipeline-json').textContent = JSON.stringify(metrics, null, 2);
+
+    const qEvals = metrics.quantized_checkpoints?.evaluations || [];
+    document.getElementById('quant-rows').innerHTML = qEvals.map(q => `<tr>
+      <td><b>${q.scheme}</b></td><td>${q.avg_bits_per_param}</td><td>${q.checkpoint_disk_kb} KB</td>
+      <td>${q.compression_ratio_vs_fp32}x</td><td>${q.global_weight_snr_db}</td>
+      <td>${q.valid_perplexity}</td><td>${q.sentiment_f1_test}</td>
+      <td>${q.sector_routing_acc_test}</td><td>${q.sector_acc_retention_pct}%</td><td>${q.chosen_minus_rejected_logp}</td>
+    </tr>`).join('');
+    document.getElementById('audio-eval-json').textContent = JSON.stringify(metrics.audio_asr_eval || {}, null, 2);
+
+    document.getElementById('audio-wav-list').innerHTML = `<table>
+      <thead><tr><th>ID & Sumber</th><th>Kelas / Sektor</th><th>Split & Status</th><th>Audio (No Denoise)</th><th>Transkrip Referensi & Whisper</th></tr></thead>
+      <tbody>${(wavRes.returned_rows || []).slice(0, 24).map(w => {
+        const pubWav = '/' + String(w.wav_path || '').replace(/^data\/asr_audio_wav\//, 'dataset/wav/');
+        return `<tr>
+          <td><b>${w.id}</b><div class="muted">${w.sumber_dataset} (${w.lisensi})</div></td>
+          <td>${w.kelas_kalimat} / ${w.sektor}</td>
+          <td>${w.split} · ${w.status_sintetis}<div class="muted">${w.duration_sec}s · ${w.rms_dbfs} dBFS</div></td>
+          <td><audio controls preload="none" src="${pubWav}" style="max-width:200px"></audio></td>
+          <td>${w.transcript_ref}${w.whisper_hyp ? `<div class="muted">Whisper: "${w.whisper_hyp}" (WER ${w.whisper_wer})</div>` : ''}</td>
+        </tr>`;
+      }).join('')}</tbody>
+    </table>`;
 
     const jsonList = catalog.catalog.json || [];
     document.getElementById('dataset-rows').innerHTML = jsonList.map(item => {

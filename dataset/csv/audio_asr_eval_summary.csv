@@ -1,0 +1,16 @@
+﻿metrik,nilai
+total_wav_clips,46
+denoise_applied,False
+format_wav,16kHz 16-bit mono PCM (tanpa denoise)
+counts_by_source,"{""atika88_11class"": 22, ""fleurs_id_human"": 12, ""umkm_sintetis"": 12}"
+split_counts,"{""train"": 27, ""valid"": 8, ""test"": 11}"
+faster_whisper_tiny_eval_clips,18
+faster_whisper_mean_wer,0.4179
+faster_whisper_mean_cer,0.184
+faster_whisper_wer_by_source,"{""atika88_11class"": 0.5483, ""fleurs_id_human"": 0.4106, ""umkm_sintetis"": 0.2949}"
+nvidia_omni_audio_eval_clips,6
+nvidia_omni_mean_wer,0.9819
+domain_3class_quantized_head_eval,"[{""scheme"": ""FP32_Baseline"", ""bits_per_weight"": 32.0, ""test_accuracy"": 1.0, ""test_f1_macro"": 1.0}, {""scheme"": ""Q4_K_M"", ""bits_per_weight"": 5.0, ""test_accuracy"": 1.0, ""test_f1_macro"": 1.0}, {""scheme"": ""FP4_FP8_Mixed"", ""bits_per_weight"": 4.5, ""test_accuracy"": 1.0, ""test_f1_macro"": 1.0}, {""scheme"": ""NVFP4"", ""bits_per_weight"": 4.5, ""test_accuracy"": 1.0, ""test_f1_macro"": 1.0}]"
+atika88_11class_test_accuracy,0.6364
+umkm_8sektor_audio_test_accuracy,0.3333
+asr_engine,"openai-whisper tiny (CPU, openaipublic.azureedge.net)"

@@ -20,11 +20,13 @@
 
 ## Peta File Inti
 - `looped_transformer.py`: PyTorch Looped Transformer (`K=3`, `d=64`, `4` heads, RoPE, Sparse MoE 4 experts top-2, per-loop KV caching, Continuous Batching scheduler, JEPA EMA, REPA).
+- `quantized_checkpoints.py`: Kuantisasi & evaluasi `Q4_K_M`, `FP4 + FP8 Mixed` (E2M1+E4M3), dan `NVFP4` (microscaling 2-level) pada checkpoint `hasil/looped_transformer.pt` → `hasil/checkpoints/` & `hasil/quantized_checkpoints_eval.json`.
+- `audio_pipeline.py`: Kurasi 46 `.wav` Indonesia 16kHz mono **tanpa denoise** (`Atika88` 11-class CC BY 4.0, `Google FLEURS id_id` CC BY 4.0, `edge-tts` UMKM SINTETIS), ekstraksi MFCC/spektral, evaluasi `openai-whisper tiny` + `nvidia/nemotron-3-nano-omni`, & klasifikasi terkuantisasi.
 - `nvidia_pipeline.py`: Probe `nvidia/nemotron-3.5-decision-8b` (`/v1/systemone`) + pengayaan `nvidia/nemotron-3.5-lightning-30b-a3b` (klasifikasi 24 sampel & 8 sektor ASR UMKM).
 - `math_econ_10.py`: 10 perhitungan lanjutan (Gaussian-Cosine, ODE Orde 2 Homogen, Eigenvalues, CRT, CAGR & SAM, Momen Kedua Eksponensial, Leontief I-O, Black-Scholes, Kalman Filter, Cobb-Douglas & Gini).
 - `pipeline.py`: Eksekutor 11 tahap ML (pre-train → labelling 3 split/3 metode/fitting → validation → mid-training+replay → post-training → safety/world model → synthetics → DPO alignment → RL Q-learning → Looped Transformer → RLHF KL).
-- `ekspor.py`: Sinkronisasi 15 dataset ke `dataset/{csv,json,jsonl,xlsx}/` dan `public/{dataset,hasil}/`.
+- `ekspor.py`: Sinkronisasi 19 dataset + 46 `.wav` ke `dataset/{csv,json,jsonl,xlsx}/` dan `public/{dataset,hasil}/`.
 - `api/{health,datasets,metrics,math,sector-route}.js` + `public/index.html` + `vercel.json`: Portal data store & simulator routing sektoral Vercel.
 
-## Dataset (15 Tabel di `dataset/` & `public/dataset/`)
-`pdb_sektor_2025_2026`, `statistik_umkm_2025_2026`, `katalog_dataset`, `nusax_sentimen`, `sintetis_8sektor`, `preferensi_dpo_sintetis`, `spesifikasi_alignment`, `sam_cagr`, `asr_umkm_indonesia`, `asr_lexicon_normalisasi`, `sektor_routing_context`, `chatbot_dialog_sektoral`, `nemotron_klasifikasi`, `math_econ_10_ringkasan`, `pipeline_11_tahap_metrik`.
+## Dataset (19 Tabel di `dataset/` & `public/dataset/` + 46 `.wav` Tanpa Denoise)
+`pdb_sektor_2025_2026`, `statistik_umkm_2025_2026`, `katalog_dataset`, `nusax_sentimen`, `sintetis_8sektor`, `preferensi_dpo_sintetis`, `spesifikasi_alignment`, `sam_cagr`, `asr_umkm_indonesia`, `asr_lexicon_normalisasi`, `sektor_routing_context`, `chatbot_dialog_sektoral`, `nemotron_klasifikasi`, `math_econ_10_ringkasan`, `pipeline_11_tahap_metrik`, `quantized_checkpoints_eval`, `quantized_checkpoints_layers`, `audio_asr_trained_dataset`, `audio_asr_eval_summary`.
